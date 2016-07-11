@@ -16,3 +16,4 @@ Repeat the process to edit and then at the end copy your sequence and either sav
 ### Notes
 * You can Drag a spell from your spell book to the editor.
 * Disable it in your addons and you can still use your normal Sequences.
+* When you copy a sequence from ingame and paste it into Notepad on Windows it will put the sequence on one line.  This is a Notepad thing that I cannot fix.  Instead use an editor like [Atom](https://atom.io/)
