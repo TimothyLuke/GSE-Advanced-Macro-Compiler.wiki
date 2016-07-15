@@ -15,9 +15,9 @@ Of these The Title in the Metadata and the Sequence are mandatory.  Everything e
 ## Metadata
 ### Title - Mandatory
 This is specified in the declaration of the sequence.  
-`Sequences['DB_Mmtest'] = {`
-`...`
-`}`
+`Sequences['DB_Mmtest'] = {
+  ...
+  }`
 This forms the frame of the sequence
 ### SpecID
 The SpecID is a numeric value that represents each specialisation for a class.  FOr example Paladins have Retribution (70), Holy (65) and Protection (66)
@@ -29,30 +29,49 @@ You can view your current specID by entering
 
 ### Author
 The author of the Sequence.
+
     `author="Draik@Nagrand"`
+
 ### helpTxt
 This is a field that is used to store notes about a macro.
+
 `helpTxt = "Talents 1231231"`
+  
 `helpTxt = "This macro does stuff.  Useful talents for this macro would be 1231231"`
+
 ### icon
 This allows you to specify an icon for the macro when it is automatically created in the Macro tab
+
 `icon='Ability_Hunter_FocusedAim'`
+
 ## StepFunction
 The StepFunction describes how a sequence is iterated through.  The standard StepFunction iterates through a sequence line by line and then returns to the first line.  Not describing a StepFunction produces these actions.
 
 An example of an advanced StepFunciton looks like
 `StepFunction = [[`
+  
   `stepa = "481121114611138312115911116"`
+  
   `limit = string.len(stepa) or 1`
+  
   `if stepc == nil then`
+  
     `stepc = 1`
+  
   `end`
+  
   `if stepc >= limit then`
+  
     `stepc = 1`
+  
   `else`
+  
     `stepc = stepc + 1`
+  
   `end`
+  
   `step = tonumber(strsub (stepa, stepc, stepc))`
+  
   `]],`
 
 ### GSStaticPriority
@@ -63,15 +82,23 @@ This is a special predefined StepFuntion that is used for Priority lists.  For e
 in a sequence this overides the sequential behaviour that is standard in GS-E and prevents having to write
 
 `StepFunction = [[`
+  
 `limit = limit or 1`
+  
 `if step == limit then`
+  
 `limit = limit % #macros + 1`
+  
 `step = 1`
+  
 `else`
+  
 `step = step % #macros + 1`
+  
 `end`
+  
 `]],`
-
+  
 in each sequence.
 
 This works like the following
@@ -122,7 +149,7 @@ What makes this powerful is that any in game command can be executed here.  For 
 
 ## PostMacro
 Similar to the PreMacro this runs after each keyclick.  It is common to put burst cooldowns and item uses like trinkets into this place.
-`    PostMacro = [[`
+`PostMacro = [[`
   
     `/startattack`
   
