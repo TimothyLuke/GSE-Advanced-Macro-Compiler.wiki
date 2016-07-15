@@ -13,11 +13,11 @@ A sequence is broken down into 5 elements.
 Of these The Title in the Metadata and the Sequence are mandatory.  Everything else is optional but you will achieve higher functionality by using it.
 
 ## Metadata
-### Title  - Mandatory
+### Title - Mandatory
 This is specified in the declaration of the sequence.  
-`    Sequences['DB_Mmtest'] = {`
-    `...`
-    `}`
+`Sequences['DB_Mmtest'] = {`
+`...`
+`}`
 This forms the frame of the sequence
 ### SpecID
 The SpecID is a numeric value that represents each specialisation for a class.  FOr example Paladins have Retribution (70), Holy (65) and Protection (66)
@@ -25,50 +25,53 @@ The SpecID is a numeric value that represents each specialisation for a class.  
 Each of these are defined at http://wowprogramming.com/docs/api_types#specID
 
 You can view your current specID by entering 
-    `/gs showspec`
+`/gs showspec`
 
 ### Author
 The author of the Sequence.
     `author="Draik@Nagrand"`
 ### helpTxt
 This is a field that is used to store notes about a macro.
-    `helpTxt = "Talents 1231231"`
-    `helpTxt = "This macro does stuff.  Useful talents for this macro would be 1231231"`
+`helpTxt = "Talents 1231231"`
+`helpTxt = "This macro does stuff.  Useful talents for this macro would be 1231231"`
 ### icon
 This allows you to specify an icon for the macro when it is automatically created in the Macro tab
-    `icon='Ability_Hunter_FocusedAim'`
+`icon='Ability_Hunter_FocusedAim'`
 ## StepFunction
 The StepFunction describes how a sequence is iterated through.  The standard StepFunction iterates through a sequence line by line and then returns to the first line.  Not describing a StepFunction produces these actions.
 
 An example of an advanced StepFunciton looks like
-    `StepFunction = [[`
-      `stepa = "481121114611138312115911116"`
-      `limit = string.len(stepa) or 1`
-      `if stepc == nil then`
-        `stepc = 1`
-      `end`
-      `if stepc >= limit then`
-        `stepc = 1`
-      `else`
-        `stepc = stepc + 1`
-      `end`
-      `step = tonumber(strsub (stepa, stepc, stepc))`
-      `]],`
+`StepFunction = [[`
+  `stepa = "481121114611138312115911116"`
+  `limit = string.len(stepa) or 1`
+  `if stepc == nil then`
+    `stepc = 1`
+  `end`
+  `if stepc >= limit then`
+    `stepc = 1`
+  `else`
+    `stepc = stepc + 1`
+  `end`
+  `step = tonumber(strsub (stepa, stepc, stepc))`
+  `]],`
 
 ### GSStaticPriority
 This is a special predefined StepFuntion that is used for Priority lists.  For example you have 4 abilities with the first being the highest priority and the last being the lowest priority.
+
     `StepFunction = GSStaticPriority,`
 
 in a sequence this overides the sequential behaviour that is standard in GS-E and prevents having to write
-`    StepFunction = [[`
-	`limit = limit or 1`
-	`if step == limit then`
-		`limit = limit % #macros + 1`
-		`step = 1`
-	`else`
-		`step = step % #macros + 1`
-	`end`
-    `]],`
+
+`StepFunction = [[`
+`limit = limit or 1`
+`if step == limit then`
+`limit = limit % #macros + 1`
+`step = 1`
+`else`
+`step = step % #macros + 1`
+`end`
+`]],`
+
 in each sequence.
 
 This works like the following
@@ -85,20 +88,34 @@ Using the GSStaticPriority StepFunction you would get in real terms something li
 
 ## PreMacro
 The PreMacro is a series of steps that are executed each key press.
-`    PreMacro = [[`
-    `/targetenemy [noharm][dead]`
-    `/petautocastoff [group] Growl`
-    `/petautocaston [nogroup] growl`
-    `]],`
-## Sequence
-This is the series of steps that are executed.  One click = 1 line of execution.  The StepFunction will determine the next line.
-`    "/castsequence Multi-Shot,Kill Command",`
-    `"/cast !Chimaera Shot",`
-    `"/cast !Dire Beast",`
-    `"/cast Cobra Shot",`
-    `"/cast Bestial Wrath",`
-    `"/cast Titan's Thunder",`
-    `"/cast A Murder of Crows",`
+
+`PreMacro = [[`
+  
+`/targetenemy [noharm][dead]`
+  
+`/petautocastoff [group] Growl`
+  
+`/petautocaston [nogroup] growl`
+  
+`]],`
+
+## Sequence - Mandatory
+This is the series of steps that are executed.  One click = 1 line of execution.  The StepFunction will determine the next line.  There must be at least one line in this area.
+
+`"/castsequence Multi-Shot,Kill Command",`
+  
+`"/cast !Chimaera Shot",`
+  
+`"/cast !Dire Beast",`
+  
+`"/cast Cobra Shot",`
+  
+`"/cast Bestial Wrath",`
+  
+`"/cast Titan's Thunder",`
+  
+`"/cast A Murder of Crows",`
+  
 
 What makes this powerful is that any in game command can be executed here.  For example you could have a line that outputs information to the player like:
     '/run print("Hellow World!")',
@@ -106,31 +123,56 @@ What makes this powerful is that any in game command can be executed here.  For 
 ## PostMacro
 Similar to the PreMacro this runs after each keyclick.  It is common to put burst cooldowns and item uses like trinkets into this place.
 `    PostMacro = [[`
+  
     `/startattack`
+  
     `/use [combat]13`
+  
     `/use [combat]14`
+  
     `]],`
+  
     `}`
+  
 From that example 11 and 12 are Rings, 13 and 14 Trinkets.
 
 # Putting it all together
 `    Sequences['DB_Ret'] = {`
+  
     `specID = 70,`
+  
     `author = "Draik",`
+  
     `helpTxt = "Retribution Single Target macro - 3311112.",`
+  
     `icon = "INV_Sword_2H_AshbringerCorrupt",`
+  
     `PreMacro = [[`
+  
     `/targetenemy [noharm][dead]`
+  
     `]],`
+  
     `'/cast Judgment',`
+  
     `'/cast Crusader Strike',`
+  
     `'/cast Blade of Justice',`
+  
     `'/cast [combat]!Consecration',`
+  
     `'/cast [combat]!Crusade',`
+  
     `'/cast !Wake of Ashes',`
+  
     `"/cast Templar's Verdict",`
+  
     `PostMacro = [[`
+  
     `/use [combat]13`
+  
     `/use [combat]14`
+  
     `]],`
+  
     `}`
