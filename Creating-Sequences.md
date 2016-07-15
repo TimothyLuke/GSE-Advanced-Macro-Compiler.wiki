@@ -1,14 +1,19 @@
 A sequence is broken down into 5 elements.
-1 Metadata
-* Title
-* SpecID
-* Author
-* helpTxt
-* icon
-2 StepFunction
-3 PreMacro
-4 Sequence
-5 PostMacro
+
+1. Metadata
+    * Title
+    * SpecID
+    * Author
+    * helpTxt
+    * icon
+
+2. StepFunction
+
+3. PreMacro
+
+4. Sequence
+
+5. PostMacro
 
 Of these The Title in the Metadata and the Sequence are mandatory.  Everything else is optional but you will achieve higher functionality by using it.
 
