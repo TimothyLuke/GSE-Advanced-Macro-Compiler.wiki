@@ -28,5 +28,5 @@ Start the first line of the NewSequences.lua with the following line then contin
 
 `local Sequences = GSMasterSequences`
 
-Youtube Example
-[![YouTube Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=CpR3yCGY8zg)
+# Youtube Example
+[![YouTube Video](https://img.youtube.com/vi/CpR3yCGY8zg/0.jpg)](https://youtu.be/CpR3yCGY8zg?t=291)
