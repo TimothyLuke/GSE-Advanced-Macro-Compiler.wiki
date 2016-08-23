@@ -41,9 +41,9 @@ The author of the Sequence.
     `author="Draik@Nagrand"`
 
 ### helpTxt
-This is a field that is used to store notes about a macro.
+This is a field that is used to store notes about a macro.  If using the Sequence Editor, this will be prepopulated with the talents you are currently using.  If you haven't selected a talent at a tier it will report a '?' for that row.
 
-`helpTxt = "Talents 1231231"`
+`helpTxt = "Talents 1,2,3,1,2,3,1"`
   
 `helpTxt = "This macro does stuff.  Useful talents for this macro would be 1231231"`
 
