@@ -6,8 +6,9 @@ A sequence is broken down into 5 elements.
     * Author
     * helpTxt
     * icon
-    * source
     * version
+    * source
+    * authorversion
 
 2. StepFunction
 
@@ -51,14 +52,14 @@ This allows you to specify an icon for the macro when it is automatically create
 
 `icon='Ability_Hunter_FocusedAim'`
 
-### source
-This will show where the macro came from.  Those from addons like GS-DraikMacros will show that as the source.  Any locally created macros will show "Local" as the source.  Local macros can be deleted via the editor.  Non local macros cannot as they will be reloaded from their source mod next time the user logs in.  
-
 ### version
-This is the internal version number of the macro.  This is unique to the character.  If two mods load a sequence with the same name this will trigger a collision.  The second macro will be loaded as version +1.  You can use the Sequence Editor to review which version you wish to remain as the active version.
+This is the internal version number of the macro.  This is unique to the character.  If two mods load a sequence with the same name this will trigger a collision.  The second macro will be loaded as version +1.  You can use the Sequence Editor to review which version you wish to remain as the active version. This will automatically be set by the mod. 
+
+### source
+This will show where the macro came from.  Those from addons like GS-DraikMacros will show that as the source.  Any locally created macros will show "Local" as the source.  Local macros can be deleted via the editor.  Non local macros cannot as they will be reloaded from their source mod next time the user logs in.  This will automatically be set by the mod.
 
 ### authorversion
-This is the version number of the mod that the macro came from.  Local macros will not have an authorversion.
+This is the version number of the mod that the macro came from.  Local macros will not have an authorversion. This will automatically be set by the mod.
 
 ## StepFunction
 The StepFunction describes how a sequence is iterated through.  The standard StepFunction iterates through a sequence line by line and then returns to the first line.  Not describing a StepFunction produces these actions.
