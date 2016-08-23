@@ -52,6 +52,9 @@ This allows you to specify an icon for the macro when it is automatically create
 
 `icon='Ability_Hunter_FocusedAim'`
 
+If you wish to have the icon update to the current spell, use 
+`icon="INV_MISC_QUESTIONMARK"`
+
 ### version
 This is the internal version number of the macro.  This is unique to the character.  If two mods load a sequence with the same name this will trigger a collision.  The second macro will be loaded as version +1.  You can use the Sequence Editor to review which version you wish to remain as the active version. This will automatically be set by the mod. 
 
@@ -66,7 +69,7 @@ The StepFunction describes how a sequence is iterated through.  The standard Ste
 
 An example of an advanced StepFunciton looks like
 `StepFunction = [[`
-  
+ 
   `stepa = "481121114611138312115911116"`
   
   `limit = string.len(stepa) or 1`
