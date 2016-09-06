@@ -36,10 +36,11 @@ This is in 1.3.2 now.
 
 To do this add this line into your lua file AFTER the sequence.  eg:
 
-...
-Sequence["DisabledSequence"] = {
--- Sequence stuff goes here
-}
-GSMasterOptions.DisabledSequences["DisabledSequence"] = true
-...
+
+`Sequence["DisabledSequence"] = {`
+`-- Sequence stuff goes here`
+`}`
+
+`GSMasterOptions.DisabledSequences["DisabledSequence"] = true`
+
 
