@@ -4,14 +4,14 @@ When GS-E loads it looks for any GS-* addons and then loads them in.  The order 
 
 How this practically looks is like this - lets use a macro named DB_Ret that is present both ingame and in GS-DraikMacros
 
-> GS-DraikMacros becomes version 1
-> my ingame edit becomes version 2
+* GS-DraikMacros becomes version 1
+* my ingame edit becomes version 2
 
 Now if i save a version in GS-myMacros this wont be loaded until the next time we do a complete reload.  For some reason in the reload myMacros is loaded before DraikMacros so you get
 
-> GS-myMacros becomes version 1  (This is supposed to be our latest version)
-> GS-DraikMacros becomes version 2
-> my ingame edit becomes version 3
+* GS-myMacros becomes version 1  (This is supposed to be our latest version)
+* GS-DraikMacros becomes version 2
+* my ingame edit becomes version 3
 
 # Tips to resolving this
 
