@@ -45,5 +45,5 @@ Zeo from WLM showed me this example of using a mod control to call another macro
     }
 
 ## How it Works
-When the User presses Shirt, This line in the base macro calls the other macro:
+When the User presses Shift, This line in the base macro calls the other macro:
     /click [mod:shift] Sha-DoTs
