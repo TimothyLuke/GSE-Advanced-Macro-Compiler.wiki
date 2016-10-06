@@ -1,6 +1,6 @@
 # GSStaticPriority
 
-GSStaticPriority is defined https://github.com/TimothyLuke/GnomeSequenced-Enhanced/blob/master/GS-Core/startup.lua#L136
+GSStaticPriority is defined https://github.com/TimothyLuke/GnomeSequenced-Enhanced/blob/master/GS-Core/startup.lua#L187
 
 It is a shorter way of writing 
 
