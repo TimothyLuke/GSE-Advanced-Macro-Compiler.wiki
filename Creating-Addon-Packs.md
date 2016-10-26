@@ -8,31 +8,39 @@ Inside that folder make two files with a text editor:
 Inside GS-NewMacros.toc:
 
 `  ## Interface: 70000`
-  
   `## Title: GS New Macros`
-  
   `## Notes: A sample random collection of new macros`
-  
   `## Author: Draik`
-  
   `## Version: r1`
-  
   `## RequiredDeps: GS-Core`
-  
   `## LoadOnDemand: 1`
   
-
   `NewSequences.lua`
+  `loaded.lua` 
 
 Start the first line of the NewSequences.lua with the following line then continue as before:
 
-`local Sequences = GSMasterSequences`
+`local GNOME, Sequences = ...`
+
+in the loaded.lua file
+
+`local KnownSequences = {}`
+`for k,_ in pairs(Sequences) do`
+  `KnownSequences[k] = true`
+  `Sequences[k].source = GNOME`
+  `Sequences[k].authorversion = modversion`
+`end`
+
+`GSImportLegacyMacroCollections(Sequences)`
+
+Using the GS API, you can do more things post load.  For examples 
+*  https://github.com/TimothyLuke/GnomeSequenced-Enhanced/blob/master/GS-DraikMacros/loaded.lua
+*  https://github.com/TimothyLuke/GS-HighPerformanceMacros/blob/master/loaded.lua
 
 # Youtube Example
 [![YouTube Video](https://img.youtube.com/vi/CpR3yCGY8zg/0.jpg)](https://youtu.be/CpR3yCGY8zg?t=291)
 
 # Administratively Disabling a Sequence in a Mod
-This is in 1.3.2 now.
 
 To do this add this line into your lua file AFTER the sequence.  eg:
 
@@ -42,5 +50,4 @@ To do this add this line into your lua file AFTER the sequence.  eg:
     }
 
     GSMasterOptions.DisabledSequences["DisabledSequence"] = true
-
 
