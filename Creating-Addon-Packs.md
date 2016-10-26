@@ -7,16 +7,15 @@ Inside that folder make two files with a text editor:
 
 Inside GS-NewMacros.toc:
 
-`  ## Interface: 70000`
-  `## Title: GS New Macros`
-  `## Notes: A sample random collection of new macros`
-  `## Author: Draik`
-  `## Version: r1`
-  `## RequiredDeps: GS-Core`
-  `## LoadOnDemand: 1`
-  
-  `NewSequences.lua`
-  `loaded.lua` 
+    ## Interface: 70100
+    ## Title: GS New Macros
+    ## Notes: A sample random collection of new macros
+    ## Author: Draik
+    ## Version: r1
+    ## RequiredDeps: GS-Core
+    ## LoadOnDemand: 1
+    NewSequences.lua
+    loaded.lua 
 
 Start the first line of the NewSequences.lua with the following line then continue as before:
 
@@ -24,14 +23,16 @@ Start the first line of the NewSequences.lua with the following line then contin
 
 in the loaded.lua file
 
-`local KnownSequences = {}`
-`for k,_ in pairs(Sequences) do`
-  `KnownSequences[k] = true`
-  `Sequences[k].source = GNOME`
-  `Sequences[k].authorversion = modversion`
-`end`
+    local GNOME, Sequences = ...
+    local modversion = GetAddOnMetadata(GNOME, "Version")
+    local KnownSequences = {}
+    for k,_ in pairs(Sequences) do
+      KnownSequences[k] = true
+      Sequences[k].source = GNOME -- do this if you don't have a source in your macros
+      Sequences[k].authorversion = modversion -- do this if you don't have an author version in your macros
+    end
 
-`GSImportLegacyMacroCollections(Sequences)`
+    GSImportLegacyMacroCollections(Sequences)  -- This loads the sequences into GS-E
 
 Using the GS API, you can do more things post load.  For examples 
 *  https://github.com/TimothyLuke/GnomeSequenced-Enhanced/blob/master/GS-DraikMacros/loaded.lua
@@ -44,10 +45,4 @@ Using the GS API, you can do more things post load.  For examples
 
 To do this add this line into your lua file AFTER the sequence.  eg:
 
-
-    Sequence["DisabledSequence"] = {
-    -- Sequence stuff goes here
-    }
-
-    GSMasterOptions.DisabledSequences["DisabledSequence"] = true
-
+    GSDisableSequence("SequenceName")
