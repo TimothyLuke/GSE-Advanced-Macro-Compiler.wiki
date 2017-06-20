@@ -1,3 +1,5 @@
+**THIS PAGE IS OUT OF DATE AND IN THE PROCESS OF BEING UPDATED**
+
 A sequence is broken down into 5 elements.
 
 1. Metadata
