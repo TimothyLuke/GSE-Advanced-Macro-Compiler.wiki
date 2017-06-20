@@ -19,4 +19,4 @@ THe first common problem is Generators and Spenders of a resource on the same li
     /castsequence [nochanneling] Call Dreadstalkers, Demonic Empowerment
 
 # reset=time do not work with GS-E
-/castsequence reset=15 spell1,spell2 is supposed to wait 15 seconds and then reset.  This only will work if its the only line in a GS-E macro and nothing in PreMacro or PostMacro. _ If that was the case why make it a GS-E macro when a normal macro will do?_  the problem is that you need to not press the macro for 15 seconds for the reset to come into play.  As soon as you spam you are not waiting 15 seconds.
+/castsequence reset=15 spell1,spell2 is supposed to wait 15 seconds and then reset.  Except thats not what reset=15 means.  It means that if I dont press the button to attempt to use this spell in 15 seconds then reset.  The second you spam this button it resets the timer.  This only will work if its the only line in a GS-E macro and nothing in PreMacro or PostMacro and you DONT HIT THE BUTTON.  
