@@ -1,3 +1,5 @@
+THIS PAGE IS OUT OF DATE AND IN THE PROCESS OF BEING UPDATED
+
 # Getting Started
 The Sequence Editor allows you to create sequences in game and test them before exporting them back out.
 
