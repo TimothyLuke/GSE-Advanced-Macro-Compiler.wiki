@@ -1,3 +1,5 @@
+**THIS PAGE IS OUT OF DATE AND IN THE PROCESS OF BEING UPDATED**
+
 Gnome Sequencer now supports addon packs. GS-Core will work as it always has but you can create optional addon packs as long as they start with GS- in the name and are set to Load on Demand.
 
 Create a folder called GS-NewMacros
