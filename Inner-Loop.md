@@ -5,12 +5,12 @@ For example i'm using the logic of Sequential.
 
 EG 
 * PreMacro
-* * Line 1
+  * Line 1
 * Sequence
-* * Line 2
-* * Line 3
+  * Line 2
+  * Line 3
 * PostMacro
-* * Line 4
+  * Line 4
 * LoopLimit 2
 
 Will execute (one line per keypress)
