@@ -1,28 +1,26 @@
 A sequence is broken down into 2 main elements.  THe Metadata sets up the macro while the MacroVersions contain the working parts.  You can have multiple versions of a macro and assign different versions to different situations. 
 
-1. Metadata
-    * Title
-    * SpecID
-    * Author
-    * Help
-    * Helpline
-    * Icon
-    * Talents
-    * Configuration Defaults
+# Metadata
+## Title
+## SpecID
+## Author
+## Help
+## Helpline
+## Icon
+## Talents
+## Configuration Defaults
+# MacroVersions
+## StepFunction
+## On Use Actions
+## PreMacro
+## KeyPress
+## Sequence
+## KeyRelease
+## PostMacro
 
-2. MacroVersions
-    * StepFunction
-    * On Use Actions
-    * PreMacro
-    * KeyPress
-    * Sequence
-    * KeyRelease
-    * PostMacro
+== Reference Example ==
 
-## Reference Example
-
-...
-
+ <nowiki>
 Sequences['SAM_RetRef'] = {
   Author="TimothyLuke",
   SpecID=70,
@@ -112,65 +110,65 @@ Sequences['SAM_RetRef'] = {
     },
   }
 }
-
-...
+ </nowiki>
 
 ## Metadata
 ### Title - Mandatory
 This is specified in the declaration of the sequence.  
-`Sequences['DB_Mmtest'] = {
+ <nowiki>
+Sequences['DB_Mmtest'] = {
   ...
-  }`
+  }
+ </nowiki>
 This forms the frame of the sequence
-### SpecID
+=== SpecID ===
 The SpecID is a numeric value that represents each specialisation for a class.  For example Paladins have Retribution (70), Holy (65) and Protection (66) or a class wide id of 2
 
 Each of these are defined at http://wowprogramming.com/docs/api_types#specID
 
 You can view your current specID by entering 
-`/gs showspec`
+ <nowiki>/gs showspec</nowiki>
 
-### Author
+=== Author ===
 The author of the Sequence.
+ <nowiki>Author="Draik@Nagrand",</nowiki>
 
-    `Author="Draik@Nagrand"`
-
-### Talents
+=== Talents ===
 This is a field that is used to store notes about a macro.  If using the Sequence Editor, this will be prepopulated with the talents you are currently using.  If you haven't selected a talent at a tier it will report a '?' for that row.
 
-`Talents = "1,2,3,1,2,3,1"`
-`Talents = "1,2,3,1,?,3,1"` 
+ <nowiki>Talents = "1,2,3,1,2,3,1"
+Talents = "1,2,3,1,?,3,1" </nowiki>
 
 A ? is used to specify that any talent can be used in this slot and it is up to the user to choose one.
   
-### Icon
+=== Icon ===
 This allows you to specify an icon for the macro when it is automatically created in the Macro tab
 
-`icon='Ability_Hunter_FocusedAim'`
+ <nowiki>icon='Ability_Hunter_FocusedAim' <,nowiki>
 
 The default uses the ? icon which will update the icon to the current spell as it is being executed.  
-`icon="INV_MISC_QUESTIONMARK"`
+ <nowiki>icon="INV_MISC_QUESTIONMARK" <,nowiki>
 
 
-## StepFunction
+=== StepFunction ===
 StepFunction = "Sequential", 
 StepFunction = "Priority", 
 
 Sequential cycles from top to bottom.  Priority is a little different - see [https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/Understarding-Priority](Priority)
 
-## KeyPress
+=== KeyPress ===
 The PreMacro is a series of steps that are executed each key press.
-...
+ <nowiki>
 PreMacro = {
   "/targetenemy [noharm][dead]",
   "/petautocastoff [group] Growl",
   "/petautocaston [nogroup] growl",
-},
+} </nowiki>
 
-## Sequence - Mandatory
+=== Sequence - Mandatory ===
 This is the series of steps that are executed.  One click = 1 line of execution.  The StepFunction will determine the next line.  There must be at least one line in this area.
 
-...
+ <nowiki>
 "/castsequence Multi-Shot,Kill Command",
 "/cast !Chimaera Shot",
 "/cast !Dire Beast",
@@ -178,20 +176,21 @@ This is the series of steps that are executed.  One click = 1 line of execution.
 "/cast Bestial Wrath",
 "/cast Titan's Thunder",
 "/cast A Murder of Crows",
-
+ </nowiki>
 What makes this powerful is that any in game command can be executed here.  For example you could have a line that outputs information to the player like:
-    '/run print("Hellow World!")',
+ <nowiki>    /run print("Hellow World!"),
+ </nowiki>
 
-## KeyRelease
+=== KeyRelease ===
 Similar to the KeyPress this runs after each keyclick.  It is common to put burst cooldowns and item uses like trinkets into this place.
-...
+ <nowiki>
 KeyRelease = [[`
   
     `/startattack`
 }
-...
+ </nowiki>
 
-## Inner Loop -- PreMacro, LoopLimit and PostMacro
+== Inner Loop -- PreMacro, LoopLimit and PostMacro ==
 
 PreMacro are steps that are executed once as the macro starts.  PostMacro is a series of steps after the macro has run a number of times specified by the LoopLimit.
 
