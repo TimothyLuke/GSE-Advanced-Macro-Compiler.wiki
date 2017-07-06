@@ -22,6 +22,7 @@ A sequence is broken down into 2 main elements.  THe Metadata sets up the macro 
 ## Reference Example
 
 ...
+
 Sequences['SAM_RetRef'] = {
   Author="TimothyLuke",
   SpecID=70,
@@ -111,6 +112,7 @@ Sequences['SAM_RetRef'] = {
     },
   }
 }
+
 ...
 
 ## Metadata
