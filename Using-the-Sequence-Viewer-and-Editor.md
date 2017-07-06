@@ -1,14 +1,10 @@
-THIS PAGE IS OUT OF DATE AND IN THE PROCESS OF BEING UPDATED
-
 # Getting Started
 The Sequence Viewer and Editor allows you browse the macros available to your class and then add them to your ingame /macros tab but also allow you to drag the icon straight to your action bar for use.
 
 to start enter /gs
 
-## Overview Video
+# Overview Video
 [https://youtu.be/ox9d0vjdACE](https://youtu.be/ox9d0vjdACE)
-
-## Viewer
 
 ## Editing a Sequence
 After selecting the macro and choosing Edit,
