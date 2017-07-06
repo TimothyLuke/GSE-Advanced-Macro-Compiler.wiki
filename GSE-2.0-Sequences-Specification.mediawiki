@@ -1,3 +1,4 @@
+= Sequence Specification =
 A sequence is broken down into 2 main elements.  THe Metadata sets up the macro while the MacroVersions contain the working parts.  You can have multiple versions of a macro and assign different versions to different situations. 
 
 # Metadata
