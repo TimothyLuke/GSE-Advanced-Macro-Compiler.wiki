@@ -192,3 +192,4 @@ KeyRelease = [[`
 
 = Inner Loop -- PreMacro, LoopLimit and PostMacro =
 
+See [https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/Inner-Loop Inner Loop]
