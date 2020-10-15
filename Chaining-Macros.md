@@ -3,7 +3,7 @@ Zeo from WLM showed me this example of using a mod control to call another macro
 ## Base Macro 
 ![Base Macro - MYARCANE](https://cdn.discordapp.com/attachments/218910059319656448/766149543829962792/unknown.png)
    
-## Shift Modifier(DoT Macro) 
+## Alt Modifier(Burst Macro) 
 ![Sub Macro](https://cdn.discordapp.com/attachments/218910059319656448/766149568748060702/unknown.png)
 
 ## How it Works
