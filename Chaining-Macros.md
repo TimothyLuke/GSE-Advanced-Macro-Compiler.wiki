@@ -1,4 +1,4 @@
-Zeo from WLM showed me this example of using a mod control to call another macro.  This example is for A Shadow Priest macro that on Shift calls a Dot applying Macro.
+Zeo from WLM showed me this example of using a mod control to call another macro.  This example is for An Arcane Mage macro that on Alt calls a Burst  Macro.
 
 ## Base Macro 
 ![Base Macro - MYARCANE](https://cdn.discordapp.com/attachments/218910059319656448/766149543829962792/unknown.png)
