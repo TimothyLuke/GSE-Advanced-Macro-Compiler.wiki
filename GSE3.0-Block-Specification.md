@@ -1,0 +1,156 @@
+Where in previous versions of GSE each line was one discreet action it was noted that sometimes you want to do an action that is more than one line.  you also at times want to not do some repeatative tasks every time.  GSE3 has moved from a single line to the concept of a "Block".
+
+**In short a Block is a series of commands to be executed on a particular click.**  Each block has a type that defines what kind of block it is.
+
+There are currently 4 types of blocks.
+* Action - A normal series of macro commands for GSE to execute on this particular click
+* Repeat - A variation on an Action block that is to be repeated within this main block every _n_ times
+* Pause - An instruction to wait either a number of clicks or seconds before proceeding
+* Loop - A series of Blocks to loop through before proceeding with the rest of the macro
+
+# Action
+An Action is simply a Lua table consisting of strings that describe what to do.  These instructions form a "Stack" that wow processes top down.
+```
+{
+    [1] = '~~KeyPress~~',
+    [2] = '/cast [nomod] 53600',
+    [3] = '~~KeyRelease~~',
+    ['Type'] = 'Action'
+}
+```
+**Note:** In GSE3 There is no KeyPress or KeyRelease.  These have been converted to GSE Macro Variables.  You must include these in each block you wish them to occur in.
+
+# Repeat
+A Repeat block is an Action block that is repeated inside the macro or the current Loop Block.  
+```
+{
+    [1] = '~~KeyPress~~',
+    [2] = '/cast [nomod] 53600',
+    [3] = '~~KeyRelease~~',
+    ['Type'] = 'Repeat',
+    ['Repeat'] = 3
+}
+```
+
+In this example, if the macro had 6 lines and this was line one, this block would be automatically inserted at line 4 and then again at line 7.
+
+# Pause
+A Pause Block replaces the `/click pause n' from GSE2.  It can pause for either a number of clicks or milliseconds
+
+To pause for 3 seconds:
+```
+{
+    ['Type'] = 'Pause',
+    ['MS'] = 3000
+}
+```
+
+To pause for 3 clicks
+```
+{
+    ['Type'] = 'Pause',
+    ['Clicks'] = 3
+}
+```
+
+To pause for the GCD
+```
+{
+    ['Type'] = 'Pause',
+    ['MS'] = "GCD"
+}
+```
+
+# Loop
+Loop Blocks replace the PreMacro, PostMacro and Internal Loop functions from GSE2  They allow for a macro to change execution type from Sequential to Priority and contain a series of Action Blocks to loop through.
+
+```
+[1] = {
+    [1] = {
+        [1] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod] 24275',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [2] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod] 20271',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [3] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod,combat] 26573',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [4] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod] 35395',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [5] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod,combat] 31935',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [6] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod] 35395',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [7] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod,combat] 31884',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [8] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod,@player,combat] 316958',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [9] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod] 20271',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [10] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod,combat] 26573',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [11] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod] 35395',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        },
+        [12] = {
+            [1] = '~~KeyPress~~',
+            [2] = '/cast [nomod,combat] 31935',
+            [3] = '~~KeyRelease~~',
+            ['Type'] = 'Action'
+        }
+    },
+    ['Type'] = 'Loop',
+    ['Repeat'] = '3',
+    ['StepFunction'] = 'Sequential'
+},
+[2] = {
+    [1] = '~~KeyPress~~',
+    [2] = '/cast [nomod] 31935',
+    [3] = '~~KeyRelease~~',
+    ['Type'] = 'Action'
+},
+
+```
+
+Note: You can have loops within loops.  StepFunctions can be either "Sequential" or "Priority"
