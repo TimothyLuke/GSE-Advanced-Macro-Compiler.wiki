@@ -80,12 +80,12 @@ At the top of each macro version is a Raw Edit button.  This button allows you t
 
 ![](https://cdn.discordapp.com/attachments/808247698805096469/856383575674454048/unknown.png)
 
+Note: this is for people who understand how Lua tables work and understand the limits that copy and pasting have with relation to quotes.  This is not forgiving.  The faintest mistake here can crash the game.
+
 ## Changes to Sequence Debugger
 The Sequence Debugger (`/gse debug`) has the ability to show the full block that was attempted to be executed each click.  This setting is in GSE's Options.
 
 ![](https://user-images.githubusercontent.com/573717/122632101-a487a600-d10f-11eb-8d87-75b0c911a0ec.png)
-
-Note: this is for people who understand how Lua tables work and understand the limits that copy and pasting have with relation to quotes.  This is not forgiving.  The faintest mistake here can crash the game.
 
 ## Block Types
 [A full list of Block types is available here.](https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/GSE3.0-Block-Specification)
