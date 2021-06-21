@@ -87,3 +87,5 @@ The Sequence Debugger (`/gse debug`) has the ability to show the full block that
 
 Note: this is for people who understand how Lua tables work and understand the limits that copy and pasting have with relation to quotes.  This is not forgiving.  The faintest mistake here can crash the game.
 
+## Block Types
+[A full list of Block types is available here.](GSE3 for GSE2 Users: https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/Understanding-GSE3-from-a-GSE2-Users-Perspective)
