@@ -28,7 +28,7 @@ A Repeat block is an Action block that is repeated inside the macro or the curre
     [2] = '/cast [nomod] 53600',
     [3] = '~~KeyRelease~~',
     ['Type'] = 'Repeat',
-    ['Repeat'] = 3
+    ['Interval'] = 3
 }
 ```
 
