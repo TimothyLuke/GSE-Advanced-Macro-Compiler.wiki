@@ -2,11 +2,12 @@ Where in previous versions of GSE each line was one discreet action it was noted
 
 **In short a Block is a series of commands to be executed on a particular click.**  Each block has a type that defines what kind of block it is.
 
-There are currently 4 types of blocks.
+There are currently 5 types of blocks.
 * Action - A normal series of macro commands for GSE to execute on this particular click
 * Repeat - A variation on an Action block that is to be repeated within this main block every _n_ times
 * Pause - An instruction to wait either a number of clicks or seconds before proceeding
 * Loop - A series of Blocks to loop through before proceeding with the rest of the macro
+* If - A choice between blocks
 
 # Action
 An Action is simply a Lua table consisting of strings that describe what to do.  These instructions form a "Stack" that wow processes top down.
@@ -155,3 +156,35 @@ Loop Blocks replace the PreMacro, PostMacro and Internal Loop functions from GSE
 In this example, the "2" block at the end is the block to be executed after the Loop is finished.  This repeats 7 Actions 3 times.
 
 Note: You can have loops within loops.  StepFunctions can be either "Sequential" or "Priority"
+
+# If
+If blocks are one of the more complicated block types.  Similar to Loops they contain other blocks.  An If Block needs a variable that is a boolean first.  This means a variable that will literally `return true` or `return false` from a function.
+```
+function()
+    if UnitRace("player") == "Orc" then
+        return true
+    else
+        return false
+    end
+end
+```
+
+The Block itself looks like the following.  The first set of actions is the True case while the second set is the False case.
+```
+{
+    [1] = {  -- True Actions
+        [1] = {
+            [1] = "/say Variable returned True",
+            ["Type"] = "Action"
+        }
+    },
+    [2] = { -- False Actions
+        [1] = {
+            [1] = "/say Variable returned False",
+            ["Type"] = "Action"
+        }
+    },
+    ["Variable"] = "MyBooleanVariable",
+    ["Type"] = "If"
+}
+```
