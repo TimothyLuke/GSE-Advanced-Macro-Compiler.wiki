@@ -18,7 +18,6 @@ I'm starting with this sequence and going to break down how it behaves
     Action 5 '/castsequence [nochanneling] Tiger Palm, Blackout Kick',
     Action 6 '/cast [nochanneling] Chi Burst',
     Action 7 '/castsequence [nochanneling] Blackout Kick, Tiger Palm',
-    }
 ```
 Assumption you cast a spell and its in the initial areas and it stays on cooldown. Any of these popping off cooldown resets things.
 
