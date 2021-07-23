@@ -10,18 +10,16 @@ Priority essentially starts at the top of the sequence and then works through cy
 123456
 1234567
 I'm starting with this sequence and going to break down how it behaves
-
-    Sequences['MonkST'] = {
-    ...
-    '/cast [nochanneling] Touch of Death',
-    '/cast [nochanneling] Rising Sun Kick',
-    '/cast [nochanneling] Fists of Fury',
-    '/cast [nochanneling] Whirling Dragon Punch',
-    '/castsequence [nochanneling] Tiger Palm, Blackout Kick',
-    '/cast [nochanneling] Chi Burst',
-    '/castsequence [nochanneling] Blackout Kick, Tiger Palm',
+```
+    Action 1 '/cast [nochanneling] Touch of Death',
+    Action 2 '/cast [nochanneling] Rising Sun Kick',
+    Action 3 '/cast [nochanneling] Fists of Fury',
+    Action 4 '/cast [nochanneling] Whirling Dragon Punch',
+    Action 5 '/castsequence [nochanneling] Tiger Palm, Blackout Kick',
+    Action 6 '/cast [nochanneling] Chi Burst',
+    Action 7 '/castsequence [nochanneling] Blackout Kick, Tiger Palm',
     }
-
+```
 Assumption you cast a spell and its in the initial areas and it stays on cooldown. Any of these popping off cooldown resets things.
 
 ## Pass 1:
@@ -72,3 +70,13 @@ Attempt TP. If this worked set this line to BK for next time.
 Chi Burst 
 Attempt Blackout Kick. If this worked set this line to TP for next time.
 (Reset)
+
+# Reverse Priority
+Works the same as Priority does but instead uses the following order:
+
+1 
+21
+321
+4321
+54321
+654321
