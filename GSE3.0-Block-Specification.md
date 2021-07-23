@@ -155,7 +155,7 @@ Loop Blocks replace the PreMacro, PostMacro and Internal Loop functions from GSE
 ```
 In this example, the "2" block at the end is the block to be executed after the Loop is finished.  This repeats 7 Actions 3 times.
 
-Note: You can have loops within loops.  StepFunctions can be either "Sequential" or "Priority"
+Note: You can have loops within loops.  Each Block has a StepFunction.  The default is Sequential.  Other Step Functions are defined https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/GSE3:-Advanced-Loop-Step-Functions---Priority-and-Reverse-Priority
 
 # If
 If blocks are one of the more complicated block types.  Similar to Loops they contain other blocks.  An If Block needs a variable that is a boolean first.  This means a variable that will literally `return true` or `return false` from a function.
