@@ -17,3 +17,5 @@ In GSE’s Options there is a troubleshooting tab now. If your macro is cycling 
 1. Toggle the ActionButtonUseKeyDownCVar
 
 ![image](https://user-images.githubusercontent.com/573717/198446107-531877dc-1ebd-4728-8519-939ef1774c47.png)
+
+The picture shows GSE default operation mode.  
