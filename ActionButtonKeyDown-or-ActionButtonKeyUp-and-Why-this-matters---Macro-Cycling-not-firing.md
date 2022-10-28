@@ -2,9 +2,10 @@ GSE works best when WoW is set to operate the instant when you press the key (Ke
 
 Each GSE Template – NOTE the thing you load into GSE isn’t a macro. It is a template from which GSE creates a hidden UI Button that is programmed to execute a series of macros (each action) which it compiles from your template – is divorced from the WoW UI. It needs a “Stub macro” to click the button so that GSE can execute your step. This Stub macro looks like
 
-#showtooltip
-/click [button:1] ELFFERALST LeftButton; [button:2] ELFFERALST RightButton; [button:3] ELFFERALST MiddleButton; [button:4] ELFFERALST Button4; [button:5] ELFFERALST Button5; ELFFERALST
-NOW each of those things are needed by GSE and do things. If you are using KeyDown (Fire as soon as I hit it) then the LeftButton section is needed and also you need to use the command /click MYSUBMACRO LeftButton for chained macros.
+```#showtooltip
+/click [button:1] ELFFERALST LeftButton; [button:2] ELFFERALST RightButton; [button:3] ELFFERALST MiddleButton; [button:4] ELFFERALST Button4; [button:5] ELFFERALST Button5; ELFFERALST```
+
+NOW each of those things are needed by GSE and do things. If you are using KeyDown (Fire as soon as I hit it) then the LeftButton section is needed and also you need to use the command `/click MYSUBMACRO LeftButton` for chained macros (see [Chaining Macros](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Chaining-Macros).
 
 If you are using KeyUp instead then this all changes. The LeftButton stuff becomes implied and if it is specified then it wont fire. So you are left with an either or situation. Use KeyDown (Performance) or KeyUp (Control)
 
