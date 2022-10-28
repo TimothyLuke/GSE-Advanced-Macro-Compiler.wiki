@@ -19,3 +19,5 @@ In GSE’s Options there is a troubleshooting tab now. If your macro is cycling 
 ![image](https://user-images.githubusercontent.com/573717/198446107-531877dc-1ebd-4728-8519-939ef1774c47.png)
 
 The picture shows GSE default operation mode.  
+
+*To make things more interesting ElvUI at the time of writing forces KeyUp mode on login.*
