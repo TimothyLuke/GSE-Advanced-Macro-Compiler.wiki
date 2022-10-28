@@ -1,0 +1,16 @@
+GSE works best when WoW is set to operate the instant when you press the key (KeyDown). Now from TBC to a couple of days ago this didn’t matter but Blizzard now requires mods to specify which they will use. This has an impact on mods and macros and is something you will need to understand. GSE will be defaulting to KeyDown to operate as it always has.
+
+Each GSE Template – NOTE the thing you load into GSE isn’t a macro. It is a template from which GSE creates a hidden UI Button that is programmed to execute a series of macros (each action) which it compiles from your template – is divorced from the WoW UI. It needs a “Stub macro” to click the button so that GSE can execute your step. This Stub macro looks like
+
+#showtooltip
+/click [button:1] ELFFERALST LeftButton; [button:2] ELFFERALST RightButton; [button:3] ELFFERALST MiddleButton; [button:4] ELFFERALST Button4; [button:5] ELFFERALST Button5; ELFFERALST
+NOW each of those things are needed by GSE and do things. If you are using KeyDown (Fire as soon as I hit it) then the LeftButton section is needed and also you need to use the command /click MYSUBMACRO LeftButton for chained macros.
+
+If you are using KeyUp instead then this all changes. The LeftButton stuff becomes implied and if it is specified then it wont fire. So you are left with an either or situation. Use KeyDown (Performance) or KeyUp (Control)
+
+In GSE’s Options there is a troubleshooting tab now. If your macro is cycling you have the following choices BUT you need to decide if using keyup or keydown.
+
+1. Update Macro Stubs - This will reset your macro stubs in /macro to the KeyDown state they need to be. If using KeyUp - you will need to modify these stubs manually.
+1. Toggle the ActionButtonUseKeyDownCVar
+
+![image](https://user-images.githubusercontent.com/573717/198446107-531877dc-1ebd-4728-8519-939ef1774c47.png)
