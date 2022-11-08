@@ -11,13 +11,20 @@ NOW each of those things are needed by GSE and do things. If you are using KeyDo
 
 If you are using KeyUp instead then this all changes. The LeftButton stuff becomes implied and if it is specified then it wont fire. So you are left with an either or situation. Use KeyDown (Performance) or KeyUp (Control)
 
+## What to do
 In GSE’s Options there is a troubleshooting tab now. If your macro is cycling you have the following choices BUT you need to decide if using keyup or keydown.
 
 1. Update Macro Stubs - This will reset your macro stubs in /macro to the KeyDown state they need to be. If using KeyUp - you will need to modify these stubs manually.
-1. Toggle the ActionButtonUseKeyDownCVar
+2. Toggle the ActionButtonUseKeyDownCVar
+3. You can now also FORCE GSE to reset to a particular mode of either KeyUp or KeyDown
 
-![image](https://user-images.githubusercontent.com/573717/198446107-531877dc-1ebd-4728-8519-939ef1774c47.png)
 
-The picture shows GSE default operation mode.  
+![image](https://user-images.githubusercontent.com/573717/200682352-6da1953c-245c-483f-98ad-a56d3d1b68fc.png)
 
-*To make things more interesting ElvUI at the time of writing forces KeyUp mode on login.*
+The picture shows GSE's Troubleshooting Tab.  
+
+## The CVar is not saving.
+*To make things more interesting ElvUI at the time of writing forces KeyUp mode on login.*  This has since been rectified but Bartender has been reported as forcing KeyUp Mode whenever you login.
+
+## 3.1.17 
+When you login to a character for the first time on 3.1.17 it will reset all the macro stubs to either KeyUp or KeyDown based on the value of ActionButtonUseKeyDownCVar
