@@ -4,10 +4,10 @@ Each GSE Template – NOTE the thing you load into GSE isn’t a macro. It is a 
 
 ```
 #showtooltip
-/click [button:1] ELFFERALST LeftButton; [button:2] ELFFERALST RightButton; [button:3] ELFFERALST MiddleButton; [button:4] ELFFERALST Button4; [button:5] ELFFERALST Button5; ELFFERALST
+/click [button:1] ELFFERALST LeftButton t; [button:2] ELFFERALST RightButton t; [button:3] ELFFERALST MiddleButton t; [button:4] ELFFERALST Button4 t; [button:5] ELFFERALST Button5 t; ELFFERALST
 ```
 
-NOW each of those things are needed by GSE and do things. If you are using KeyDown (Fire as soon as I hit it) then the LeftButton section is needed and also you need to use the command `/click MYSUBMACRO LeftButton` for chained macros (see [Chaining Macros](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Chaining-Macros).
+NOW each of those things are needed by GSE and do things. If you are using KeyDown (Fire as soon as I hit it) then the LeftButton section is needed and also you need to use the command `/click MYSUBMACRO LeftButton t` for chained macros (see [Chaining Macros](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Chaining-Macros).
 
 If you are using KeyUp instead then this all changes. The LeftButton stuff becomes implied and if it is specified then it wont fire. So you are left with an either or situation. Use KeyDown (Performance) or KeyUp (Control)
 
