@@ -15,7 +15,7 @@ If you are using KeyUp instead then this all changes. The LeftButton stuff becom
 In GSE’s Options there is a troubleshooting tab now. If your macro is cycling you have the following choices BUT you need to decide if using keyup or keydown.
 
 1. Update Macro Stubs - This will reset your macro stubs in /macro to the KeyDown state they need to be. If using KeyUp - you will need to modify these stubs manually.
-2. Toggle the ActionButtonUseKeyDownCVar
+2. Toggle the ActionButtonUseKeyDown CVar
 3. You can now also FORCE GSE to reset to a particular mode of either KeyUp or KeyDown
 
 
@@ -28,3 +28,6 @@ The picture shows GSE's Troubleshooting Tab.
 
 ## 3.1.17 
 When you login to a character for the first time on 3.1.17 it will reset all the macro stubs to either KeyUp or KeyDown based on the value of ActionButtonUseKeyDownCVar
+
+## 3.1.19
+3.1.19 also manages the /click command in templates and auto adjusts it depending on the value of ActionButtonUseKeyDown 
