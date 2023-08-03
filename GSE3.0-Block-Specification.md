@@ -189,4 +189,4 @@ The Block itself looks like the following.  The first set of actions is the True
 }
 ```
 
-If blocks also have the limit that they are not able to be updated in combat.  When you zone or enter a dungeon or flag for PVP etc your macro template is recompiled and updated.  If blocks are only evaluated then.  They are not able to update for things like “What is my Target?” They can however check “am I in a particular zone?” “Do I have a particular talent?” “Am I a particular spec?”
+If blocks also have the limit that they are not able to be updated in combat.  When you zone or enter a dungeon or flag for PVP etc your macro template is recompiled and updated.  If blocks are only evaluated then.  As of 3.1.38 these are also evaluated when you change target so can do things dependant on the target selected.
