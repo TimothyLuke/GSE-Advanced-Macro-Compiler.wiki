@@ -1,5 +1,16 @@
 GSE works best when WoW is set to operate the instant when you press the key (KeyDown). Now from TBC to the launch of Dragonflight, this didn’t matter but Blizzard now requires mods to specify which they will use. This has an impact on mods and macros and is something you will need to understand. GSE will be defaulting to KeyDown to operate as it always has.
 
+Knowing about this matters as your UI can now only work on one mode and not the other. The symptom that your UI is in one mode and GSE is setup for the other is you click the button and nothing happens. GSE depends on the WoW macro /click command and how that command works is different completely for KeyUp and KeyDown. Once loaded GSE can listen for that setting to change but on load that setting is not always available so it goes with what it was last set to.
+
+This setting is stored server side. Uninstalling and reinstalling just puts you back exactly where you were. Until you fix the problem you can uninstall and reinstall 100000 times and nothing will change.
+
+The common reasons for this to occur: Blizzard patched something and reset this setting, another mod was updated and changed this setting or the wind changed outside and the result is that this setting changed. It’s not something you have any control over but need to keep on top of.
+
+The fix: set it to KeyUp and see if it’s the same. If so set it KeyDown.
+
+
+
+# Further Information
 Each GSE Template – NOTE the thing you load into GSE isn’t a macro. It is a template from which GSE creates a hidden UI Button that is programmed to execute a series of macros (each action) which it compiles from your template – is divorced from the WoW UI. It needs a “Stub macro” to click the button so GSE can execute your step. This Stub macro looks like
 
 ```
