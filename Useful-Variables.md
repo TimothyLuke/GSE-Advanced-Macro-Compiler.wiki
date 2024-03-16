@@ -54,3 +54,21 @@ function()
  end
 end
 ```
+
+# Afflicted
+Add a dispell as a mouseover when doing keys with the Afflicted affix.
+```
+function()
+  If not GSE.isEmpty(GSE.inMythicPlus) then
+    local affixlist = C_MythicPlus.GetCurrentAffixes()
+    for _,j in ipairs(affixlist) do
+      -- The 135 here is the AffixID for Afflicted.  From C_MythicPlus.GetCurrentAffixes()
+      if j.id == 135 then 
+        -- Change the Cleanse Toxins here to your classes Dispel/Decurse/etc
+        return "/cast [@mouseover,help,exists] Cleanse Toxins"  
+      end
+    end
+  end
+  return " "
+end
+```
