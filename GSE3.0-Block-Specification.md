@@ -61,6 +61,10 @@ To pause for the GCD
     ['MS'] = "GCD"
 }
 ```
+Pauses work by counting clicks.  GSE’s is unable to tell time within the combat sandbox but if clicking at a consistent rate GSE knows that x clicks = 1 second.  If you are spamming at 250ms externally to the game, you would put 250 in the External MS field in GSE’s options.  This tells GSE that each click is 250ms so 4 clicks would be 1 second.  If the external value you use and the internal option value are not identical then the math will be wrong and GSE won’t be able to count correctly.
+
+It should also be noted that for the pause to evaluate you still need to be clicking the button in game at the same rate.
+
 
 # Loop
 Loop Blocks replace the PreMacro, PostMacro and Internal Loop functions from GSE2  They allow for a macro to change execution type from Sequential to Priority and contain a series of Action Blocks to loop through.
