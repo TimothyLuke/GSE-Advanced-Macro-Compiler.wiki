@@ -1,0 +1,12 @@
+# Why does my macro lock
+There are two types of locks- a GCD lock and castsequence locks.
+
+If you are using /castsequence lines in your macro there are a number of gotchas you MUST become familiar with. The first is it’s broken and inconsistent. You may respond but it’s always worked for me. Just wait till it starts acting weird and remember this post. Blizzard are aware of the problems however are not inclined to fix them as in the scenarios they have designed castsequence for it works fine.
+
+You need to know every spell in a castsequence. If you don’t the castsequence will get stuck. A castsequence won’t progress unless the current attempted cast succeeds. If the spell you are attempting is on cooldown or doesn’t have the resource or the gcd is in effect it won’t succeed and will loop back to the same point. There are generators for things like holy power or combo points etc. if your castsequence is trying to do a finisher and you don’t have the points it will sit there and keep trying until you do have the points.
+
+You can use not knowing a spell to your advantage. /castsequence spell1, null is a common way of casting a spell once. The key to this is that null is not a spell. Except it is an item and is an abbreviation of a spell. Sometimes Blizzard goes oh you are trying to cast null you must mean Nullification Barrier oh you can’t cast that yet. Wait it’s a GCD ability so I will lock the rest of your macro.
+
+GCD locks happen when you try to cast two or more abilities at the same time. The rules are pretty simple first in first served. You need to think of each line in the sequence part of your macro like the hamburger patty. There are buns above and below it and other layers around it. The lines in key press make up the layers above the patty while the lines in KeyRelease form the layers under the patty. When you press a key that entire stack is sent to WoW. The first GCD ability that meats the modifiers and conditions is the only one processed irrespective of if it’s on cooldown or not or able to be cast or not. Even putting GCD spells from other classes can lock the stack.
+
+To join the dots remember that null that’s sometimes turning into nullification barrier? It’s on the GCD so even though it’s not in your class the rest of your macro can lock.
