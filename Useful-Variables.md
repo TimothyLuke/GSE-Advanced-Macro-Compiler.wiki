@@ -93,7 +93,7 @@ Check if a Spell is known.  This takes either an ID or a Spell Name
 ```
 function(spellID)
     local SpellBookSlot = C_SpellBook.FindSpellBookSlotForSpell(spellID)
-    return GSE.isEmpty(SpellBookSlot[1]) 
+    return SpellBookSlot > 0
 end
 ```
 
