@@ -20,7 +20,7 @@ The action type determines what type of thing SecureActionButtonTemplate will do
 ## Unit Name
 The Unit Name is the target a spell can be cast on.  This is mostly synonymous with the @ mods used in macro commands.  player for example = [@player], focus for [@focus].  The values that can be used here are defined [https://warcraft.wiki.gg/wiki/UnitId](https://warcraft.wiki.gg/wiki/UnitId)
 
-### #cursor workaround.
+### @cursor workaround.
 Now @cursor does not have a replacement that can be used in this case.  To work around this you need to create an ordinary macro and change the Action type to Macro. This isn't ideal, and I am tracking how this progresses in https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/issues/1436
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/dcb40a98-d1aa-476c-837a-057fe9c05a90)
