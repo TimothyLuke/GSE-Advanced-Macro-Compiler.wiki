@@ -101,28 +101,32 @@ end
 Add a dispell as a mouseover when doing keys with the Afflicted affix.
 ```
 function()
-  If not GSE.isEmpty(GSE.inMythicPlus) then
-    local affixlist = C_MythicPlus.GetCurrentAffixes()
-    for _,j in ipairs(affixlist) do
-      -- The 135 here is the AffixID for Afflicted.  From C_MythicPlus.GetCurrentAffixes()
-      if j.id == 135 then 
-
-        local cleanse = {
-              [2] = "Cleanse Toxins", -- Paladin also Cleanse
-              [5] = "Improved Purify", -- Priest also Power Word: Life
-              [7] = "Purify Spirit", -- Shaman also Poison Cleansing Totem
-              [8] = "Remove Curse", -- Mage
-              [10] = "Detox", -- Monk
-              [11] = "Nature's Cure", -- Druid also Remove Corruption
-              [13] = "Naturalize" -- Evoker also Cauterizing Flame and Expunge (for Devastation)
-        }
-
-        -- Change the Cleanse Toxins here to your classes Dispel/Decurse/etc
-        return "/cast [@mouseover,help,exists] " .. cleanse[GSE.GetCurrentClassID()]
-      end
+    local cleanse = {
+        [2] = "Cleanse Toxins", -- Paladin also Cleanse
+        [5] = "Improved Purify", -- Priest also Power Word: Life
+        [7] = "Purify Spirit", -- Shaman also Poison Cleansing Totem
+        [8] = "Remove Curse", -- Mage
+        [10] = "Detox", -- Monk
+        [11] = "Nature's Cure", -- Druid also Remove Corruption
+        [13] = "Naturalize" -- Evoker also Cauterizing Flame and Expunge (for Devastation)
+    }
+    
+    if GSE.isEmpty(cleanse[GSE.GetCurrentClassID()]) then
+        return ""
     end
-  end
-  return ""
+    If not GSE.isEmpty(GSE.inMythicPlus) then
+        local affixlist = C_MythicPlus.GetCurrentAffixes()
+        for _,j in ipairs(affixlist) do
+            -- The 135 here is the AffixID for Afflicted.  From C_MythicPlus.GetCurrentAffixes()
+            if j.id == 135 then 
+                
+                
+                -- Change the Cleanse Toxins here to your classes Dispel/Decurse/etc
+                return "/cast [@mouseover,help,exists] " .. cleanse[GSE.GetCurrentClassID()]
+            end
+        end
+    end
+    return ""
 end
 ```
 _Note: this last variable works can be used in TWW in a Managed Macro._
