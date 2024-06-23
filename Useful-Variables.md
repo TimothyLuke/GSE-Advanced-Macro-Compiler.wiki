@@ -106,12 +106,23 @@ function()
     for _,j in ipairs(affixlist) do
       -- The 135 here is the AffixID for Afflicted.  From C_MythicPlus.GetCurrentAffixes()
       if j.id == 135 then 
+
+        local cleanse = {
+              [2] = "Cleanse Toxins", -- Paladin also Cleanse
+              [5] = "Improved Purify", -- Priest also Power Word: Life
+              [7] = "Purify Spirit", -- Shaman also Poison Cleansing Totem
+              [8] = "Remove Curse", -- Mage
+              [10] = "Detox", -- Monk
+              [11] = "Nature's Cure", -- Druid also Remove Corruption
+              [13] = "Naturalize" -- Evoker also Cauterizing Flame and Expunge (for Devastation)
+        }
+
         -- Change the Cleanse Toxins here to your classes Dispel/Decurse/etc
-        return "/cast [@mouseover,help,exists] Cleanse Toxins"  
+        return "/cast [@mouseover,help,exists] " .. cleanse[GSE.GetCurrentClassID()]
       end
     end
   end
-  return " "
+  return ""
 end
 ```
-_Note: this last variable works for Dragonflight.  Check back later for a TWW version_
+_Note: this last variable works can be used in TWW in a Managed Macro._
