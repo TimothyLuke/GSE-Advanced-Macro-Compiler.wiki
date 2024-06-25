@@ -114,7 +114,7 @@ function()
     if GSE.isEmpty(cleanse[GSE.GetCurrentClassID()]) then
         return ""
     end
-    if not GSE.isEmpty(GSE.inMythicPlus) then
+    if GSE.inMythicPlus then
         local affixlist = C_MythicPlus.GetCurrentAffixes()
         for _,j in ipairs(affixlist) do
             -- The 135 here is the AffixID for Afflicted.  From C_MythicPlus.GetCurrentAffixes()
