@@ -130,3 +130,21 @@ function()
 end
 ```
 _Note: this last variable works can be used in TWW in a Managed Macro._
+
+## HeartEssence
+Use the neck from Battle for Azeroth
+```
+function()
+        local itemLink = GetInventoryItemLink("player", 2)
+        if not GSE.isEmpty(itemLink) then
+            local GetItemInfo = C_Item and C_Item.GetItemInfo or GetItemInfo
+            if GetItemInfo(itemLink) == "Heart of Azeroth" then
+                return "/cast [combat,nochanneling] Heart Essence"
+            else
+                return ""
+            end
+        else
+            return ""
+        end
+    end
+```
