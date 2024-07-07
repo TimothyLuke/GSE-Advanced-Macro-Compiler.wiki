@@ -1,6 +1,9 @@
 # Preamble
 Up until The War Within, Mods like GSE were able to use the MacroText attribute on WoW's [SecureActionButtonTemplate](https://warcraft.wiki.gg/wiki/SecureActionButtonTemplate).  This ability was removed with the War Within Alpha.  What this means for mods is that they no longer can execute macro commands. With the remaining capabilities of SecureActionButtonTemplate, GSE can retain its capabilities by using it directly.  GSE now consists of 3 main sections.  Sequences, Variables and Macros.  The menu to these is shown when you hit `/gse`.
 
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/a8669f0f-8dea-4d20-90a6-98822fa4f73b)
+
+
 # Sequences
 The updated Sequences replace the actions of GSE 3.1.  The old sequence viewer/menu has been merged with the editor and you select the Template you want to work on from the left.
 * Spell/Item/Macro/Toy/Pet Ability
