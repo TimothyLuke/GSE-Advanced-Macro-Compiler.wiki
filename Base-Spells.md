@@ -8,8 +8,6 @@ While this worked - underneath the covers I had a list, and was checking it twic
 
 What this also means is that we can write a macro to work across specs now.  Whether you would want to do that or not is another matter.
 
-There are some circumstances where you actually need a specific version of a spell.  Shadow Priests can cast Void Bolt (and it needs to specifically be void bolt not the base spell) when channeling a certain ability.  To do this prefix the line with $$ eg `$$/cast Void Bolt` or `$$/castsequence spell1, Void Bolt , spell3, etc`
-
 I have seen people saying the work around is /use.  /use is for items /cast is for spells.  This becomes more important when /use is matched up with itemid’s and equipment slots not spellid’s.  
 
 Before you really freak out you can do some simple tests.  Take a spell you are trying to add to your macro and do the following: (You will need to turn off stuff like ElvUI for this to work)
