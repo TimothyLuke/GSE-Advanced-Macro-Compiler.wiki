@@ -7,13 +7,13 @@ The updated Sequences replace the actions of GSE 3.1.  The old sequence viewer/m
 * Unit Name
 * Action Type
 
-![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/93331afa-7582-481c-a2ec-b586b21c868e)
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/fad69857-762d-4ab3-81f3-d627640710fd)
 
 ## Action Type
 The action type determines what type of thing SecureActionButtonTemplate will do on this click.  
 * Pet Ability is for Pet skills like Claw 
 * Toy for a Toybox Item 
-* Macro to call another macro that exists in /macro
+* Macro to call another macro that exists in /macro or enter directly some Macro commands
 * Item to use an item
 * Spell to use a spell
 
@@ -21,9 +21,7 @@ The action type determines what type of thing SecureActionButtonTemplate will do
 The Unit Name is the target a spell can be cast on.  This is mostly synonymous with the @ mods used in macro commands.  player for example = [@player], focus for [@focus].  The values that can be used here are defined [https://warcraft.wiki.gg/wiki/UnitId](https://warcraft.wiki.gg/wiki/UnitId)
 
 ### @cursor workaround.
-Now @cursor does not have a replacement that can be used in this case.  To work around this you need to create an ordinary macro and change the Action type to Macro. This isn't ideal, and I am tracking how this progresses in https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/issues/1436
-
-![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/dcb40a98-d1aa-476c-837a-057fe9c05a90)
+Now @cursor does not have a replacement that can be used with Spell or Items types.  You have to use a macro block with the commands for this.
 
 ## Spell/Item/Macro/Toy/Pet Ability
 The thing you actually want to do.  In the case of spells these are stored as their ID to allow for translation between languages.  For items, these can be the item name or the [https://warcraft.wiki.gg/wiki/Equipment_slot](Paperdoll Slot).  In the future, items might also store their ID to allow for translation between languages.
@@ -50,4 +48,22 @@ If the macro name is the same as the GSE Sequence, GSE can update the icon as yo
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/495b68ff-7158-4c5f-be48-fdba2f4a8265)
 
-Note: By the time TWW enters prepatch it is hoped that a macro manager component will be included in GSE.
+# KeyBinding
+You don't need to use the /macro stub anymore.  You can directly Keybind a GSE Sequence.  This is required if you are using any Macro Blocks.
+
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/b6146627-c080-4062-aaf4-3c7a1c096fb2)
+
+# Exporting
+
+Right Clicking on a Sequence, Variable or Macro will open a popup menu where you can choose to Export.
+
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/bd367cf8-978b-4e73-a470-3288860f63bc)
+
+# Patron Exclusives
+## Combined Export
+GSE Patrons can combine a collection of these to export a group of things as one import.
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/8de4183e-a5a3-4652-ac20-d1bf2b5e656c)
+
+## Autocomplete
+Pressing the Tab key on the Spell or Macro box will popup known spells and known variables.
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/40920293-8976-44cd-9da5-1f80a546174e)
