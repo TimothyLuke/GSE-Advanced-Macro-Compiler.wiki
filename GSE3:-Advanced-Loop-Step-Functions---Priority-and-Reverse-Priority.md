@@ -25,25 +25,25 @@ Assumption you cast a spell and its in the initial areas and it stays on cooldow
 Touch of Death
 (Reset)
 
-## Pass2:
+## Pass 2:
 Touch of Death  
 Rising Sun Kick
 (Reset)
 
-## Pass3:
+## Pass 3:
 Touch of Death 
 Rising Sun Kick  
 Fists of Fury
 (Reset)
 
-## Pass4:
+## Pass 4:
 Touch of Death  
 Rising Sun Kick  
 Fists of Fury 
 Whirling Dragon Punch
 (Reset)
 
-## Pass5:
+## Pass 5:
 Touch of Death 
 Rising Sun Kick 
 Fists of Fury 
@@ -51,7 +51,7 @@ Whirling Dragon Punch
 Attempt Tiger Palm. If this worked set this line to Blackout Kick for next time otherwise leave it as TP
 (Reset)
 
-## Pass6 – (TP worked at 5):
+## Pass 6 – (TP worked at 5):
 Touch of Death 
 Rising Sun Kick 
 Fists of Fury
@@ -60,7 +60,7 @@ Attempt Blackout Kick. If this worked set this line to TP for next time.
 Chi Burst
 (Reset)
 
-## Pass7 – (TP worked at 5, BK worked at 6):
+## Pass 7 – (TP worked at 5, BK worked at 6):
 Touch of Death 
 Rising Sun Kick 
 Fists of Fury 
@@ -79,3 +79,4 @@ Works the same as Priority does but instead uses the following order:
 4321
 54321
 654321
+7654321
