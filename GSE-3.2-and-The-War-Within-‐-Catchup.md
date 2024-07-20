@@ -47,7 +47,7 @@ Macros now all have to be located in /macro.  In previous versions of GSE, you u
 
 To call a GSE Sequence you need a `/click` line in the macro.  The format of this command is still dependent on the CVar [ActionButtonKeyDown](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing).  This /click command can use mods so things like `/click [nochanneling] GSESEQUENCE` is both possible and practical.  It is recommended to swap to KeyUp as opposed to KeyDown as the extra characters for KeyDown chew up valuable characters.
 
-If the macro name is the same as the GSE Sequence, GSE can update the icon as you use the sequence.  This method for using a GSE Sequence is fraught with failure and will only work for the simplest of situations.  YOu need to KeyBind a GSE Sequence instead
+If the macro name is the same as the GSE Sequence, GSE can update the icon as you use the sequence.  This method for using a GSE Sequence, is fraught with failure and will only work for the simplest of situations.  There is no option for GSE to create a /macro stub any longer.  You need to KeyBind a GSE Sequence instead
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/495b68ff-7158-4c5f-be48-fdba2f4a8265)
 
