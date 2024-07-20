@@ -47,14 +47,19 @@ Macros now all have to be located in /macro.  In previous versions of GSE, you u
 
 To call a GSE Sequence you need a `/click` line in the macro.  The format of this command is still dependent on the CVar [ActionButtonKeyDown](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing).  This /click command can use mods so things like `/click [nochanneling] GSESEQUENCE` is both possible and practical.  It is recommended to swap to KeyUp as opposed to KeyDown as the extra characters for KeyDown chew up valuable characters.
 
-If the macro name is the same as the GSE Sequence, GSE can update the icon as you use the sequence.  You can also create a stub sequence by right clicking on the Sequence in the Editor
+If the macro name is the same as the GSE Sequence, GSE can update the icon as you use the sequence.  This method for using a GSE Sequence is fraught with failure and will only work for the simplest of situations.  YOu need to KeyBind a GSE Sequence instead
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/495b68ff-7158-4c5f-be48-fdba2f4a8265)
 
 # KeyBinding
-You don't need to use the /macro stub anymore.  You can directly Keybind a GSE Sequence.  This is required if you are using any Macro Blocks.  This should be the default go to rather than creating a /macro stub.
+You don't need to use the /macro stub anymore.  You can directly Keybind a GSE Sequence.  This is required if you are using any Macro Blocks instead of using a /macro stub.    
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/b6146627-c080-4062-aaf4-3c7a1c096fb2)
+
+## Using Weakauras to track your Sequence
+You can use the following WeakAura to track how your sequence is executing.  This is similar to the feedback from creating a /macro stub in previous versions.  https://wago.io/stqLDfNWeL
+
+If you wanted to create your own WeakAura, documentation on the GSE Event and the WeakAura trigger needed to do this is located as part of https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/issues/1504
 
 # Exporting
 
