@@ -1,7 +1,7 @@
 # Preamble
-Up until The War Within, Mods like GSE were able to use the MacroText attribute on WoW's [SecureActionButtonTemplate](https://warcraft.wiki.gg/wiki/SecureActionButtonTemplate).  This ability was removed with the War Within Alpha and a limited version has been reinstated for The War Within Beta.  What this means for mods is that there are limits on what Macro commands a Mod like GSE can execute.  To compensate for this GSE can call upon the remaining capabilities of SecureActionButtonTemplate, GSE can retain its capabilities by using it directly.  GSE now consists of 3 main sections.  Sequences, Variables and Macros.  The menu to these is shown when you hit `/gse`.
+Up until The War Within, Mods like GSE were able to use the MacroText attribute on WoW's [SecureActionButtonTemplate](https://warcraft.wiki.gg/wiki/SecureActionButtonTemplate).  This ability was removed with the War Within Alpha and a limited version has been reinstated for The War Within Beta.  What this means for mods is that there are limits on what Macro commands a Mod like GSE can execute.  To compensate for this GSE can call upon the remaining capabilities of SecureActionButtonTemplate, GSE can retain its capabilities by using it directly.  GSE now consists of 4 main sections.  Sequences, Keybindings, Variables and Macros.  The menu to these is shown when you hit `/gse`.
 
-![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/a8669f0f-8dea-4d20-90a6-98822fa4f73b)
+![image](https://github.com/user-attachments/assets/cc620f37-2560-42f2-8861-f6eeaba2b9b4)
 
 
 # Sequences
