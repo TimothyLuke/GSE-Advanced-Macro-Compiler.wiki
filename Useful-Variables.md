@@ -25,6 +25,19 @@ A Binary Function will only return _true_ or _false_
 
 A list of functions for the WoW API can be found at https://warcraft.wiki.gg/wiki/World_of_Warcraft_API
 
+# Referencing a Variable
+Each variable is loaded into a special namespace - `GSE.V`.  Each Variable can then be referenced as `GSE.V["VariableName"]()` or `GSE.V.VariableName()`. This allows these variables to be used in other mods like Weakauras.  When calculating the number of characters in a macrotext action, GSE will count the result from the Variable.
+
+To use a variable in GSE use the following `=GSE.V["VariableName"]()` on either a blank line in Macrotext or as the only entry in a Spell or Unit Box.  This has to be on its own line and the = must be the first character on that line.  You can also use varagrs if your function supports it eg `=GSE.V["TopDPS"](2)` Pass in that we want the second value from the TopDPS variable.
+
+## Macrotext Example
+This example will insert the value of the Afflicted variable from below this page into the macrotext on a GSE Sequence Action.
+```
+=GSE.V["Afflicted"]()
+/targetenemy [noharm][dead]
+/cast spell1
+```
+
 # Useful Variables
 ## Highest DPS
 To obtain from Details the Highest DPS from the last fight:
