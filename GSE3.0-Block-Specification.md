@@ -162,16 +162,20 @@ In this example, the "2" block at the end is the block to be executed after the 
 Note: You can have loops within loops.  Each Block has a StepFunction.  The default is Sequential.  Other Step Functions are defined https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/GSE3:-Advanced-Loop-Step-Functions---Priority-and-Reverse-Priority
 
 # If
-If blocks are one of the more complicated block types.  Similar to Loops they contain other blocks.  An If Block needs a variable that is a boolean first.  This means a variable that will literally `return true` or `return false` from a function.
-```
-function()
-    if UnitRace("player") == "Orc" then
-        return true
-    else
-        return false
-    end
-end
-```
+If blocks are one of the more complicated block types.  Similar to Loops they contain other blocks.  An If Block needs a variable that is truthy.  This means that if a bunch of code executes and returns something it is considered true and if instead it returns a nil or false it treats that as False.
+
+The first is the Variable section - you now put the Implementation Reference into the If Block Variable field.  This allows you to use any function in the WoW API or an inline statement as well as GSE Variables.  
+
+![image](https://github.com/user-attachments/assets/0dc5c731-9424-49b5-a730-b2901243803a)
+
+
+You can also use `= true` and `= false` as the Variable to test the If Block
+
+![image](https://github.com/user-attachments/assets/a57d25fa-bda5-42ec-93c7-77d2550c3d8b)
+
+GSE Patrons can tab in the Variable block to get a popup
+![image](https://github.com/user-attachments/assets/82775c11-dfca-4268-b20f-0c0077edb773)
+
 
 The Block itself looks like the following.  The first set of actions is the True case while the second set is the False case.
 ```
@@ -188,7 +192,7 @@ The Block itself looks like the following.  The first set of actions is the True
             ["Type"] = "Action"
         }
     },
-    ["Variable"] = "MyBooleanVariable",
+    ["Variable"] = "=GSE.V['MyVariable]()",
     ["Type"] = "If"
 }
 ```
