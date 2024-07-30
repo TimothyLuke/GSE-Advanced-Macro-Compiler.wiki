@@ -61,7 +61,7 @@ You don't need to use the /macro stub anymore.  You can directly Keybind a GSE S
 ## Using Weakauras to track your Sequence
 You can use the following WeakAura to track how your sequence is executing.  This is similar to the feedback from creating a /macro stub in previous versions.  https://wago.io/stqLDfNWeL
 
-If you wanted to create your own WeakAura, documentation on the GSE Event and the WeakAura trigger needed to do this is located as part of https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/issues/1504
+If you wanted to create your own WeakAura, documentation on the GSE Event and the WeakAura trigger needed to do this is located as part of https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence
 
 # Exporting
 
