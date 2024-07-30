@@ -1,0 +1,15 @@
+Keybinding was added in GSE with in The War Within.  Basically Blizzard changed the rules with TWW.  The short version is the new rule is that you cannot have a macro (like on your actionbar) call another macro (like a GSE Sequence).  What you need to instead, is KeyBind the GSE Sequence directly.
+
+In the GSE main menu the KeyBinding button brings up the KeyBinding interface
+![image](https://github.com/user-attachments/assets/b1554e9f-db8f-4591-8f1c-d805e282635f)
+
+# KeyBinding UI
+![image](https://github.com/user-attachments/assets/a08fd315-1c26-4667-bba2-407d0142f29e)
+When you open KeyBindings, you will see a list on the left of your current KeyBindings.  Selecting these will allow for editing them on the right.  To set a KeyBinding Click the Button "Set Key to Bind" then hit the key or combination like SHIFT-Key.  There are Special KeyBindings available those are on the next Button.
+
+Your Sequences are in the drop down list.  By Default it will bind for All talent loadouts however you can select that this binding only works for specific loadouts.  When you change loadouts these bindings will change.
+![image](https://github.com/user-attachments/assets/f467e376-91a5-45b0-adc9-97bb1718d967)
+
+## Special KeyBindings
+Special Keybindings allow for the keybinding of Controllers and other keybinds that are not always present in WoW.  WoW listens to these keybinds but they are not present for everyone so the KeyBind Button doesn't always recognise them.
+![image](https://github.com/user-attachments/assets/4a744d43-978c-412b-9123-e917c6707c10)
