@@ -13,3 +13,11 @@ Your Sequences are in the drop down list.  By Default it will bind for All talen
 ## Special KeyBindings
 Special Keybindings allow for the keybinding of Controllers and other keybinds that are not always present in WoW.  WoW listens to these keybinds but they are not present for everyone so the KeyBind Button doesn't always recognise them.
 ![image](https://github.com/user-attachments/assets/4a744d43-978c-412b-9123-e917c6707c10)
+
+## Xbox Specifics
+PAD1         = 'Xbox/A'
+PAD2         = 'Xbox/B'
+PAD3         = 'Xbox/X'
+PAD4         = 'Xbox/Y'
+
+Some people have reported that they needed to /reload for the Controller to work after KeyBinding.
