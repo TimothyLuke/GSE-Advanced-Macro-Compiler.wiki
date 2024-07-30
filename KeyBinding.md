@@ -5,7 +5,7 @@ In the GSE main menu the KeyBinding button brings up the KeyBinding interface
 
 # KeyBinding UI
 ![image](https://github.com/user-attachments/assets/a08fd315-1c26-4667-bba2-407d0142f29e)
-When you open KeyBindings, you will see a list on the left of your current KeyBindings.  Selecting these will allow for editing them on the right.  To set a KeyBinding Click the Button "Set Key to Bind" then hit the key or combination like SHIFT-Key.  There are Special KeyBindings available those are on the next Button.
+When you open KeyBindings, you will see a list on the left of your current KeyBindings.  Selecting these will allow for editing them on the right.  To set a KeyBinding Click the Button "Set Key to Bind" then hit the key or combination like SHIFT-Key.  There are Special KeyBindings available those are on the next Button.  When you bind it is binding for the spec you are in.  To bind another spec you need to change specs.
 
 Your Sequences are in the drop down list.  By Default it will bind for All talent loadouts however you can select that this binding only works for specific loadouts.  When you change loadouts these bindings will change.
 ![image](https://github.com/user-attachments/assets/f467e376-91a5-45b0-adc9-97bb1718d967)
