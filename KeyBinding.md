@@ -22,5 +22,11 @@ Special Keybindings allow for the keybinding of Controllers and other keybinds t
 
 Some people have reported that they needed to /reload for the Controller to work after KeyBinding.
 
+# Sky Riding when using Keybinds
+Dragonflight added a special toolbar for "Sky Riding" formerly known as Dragon Riding.  If you keybound Keys 1-7 to GSE those keys are no longer bound to the SkyRiding Action bar.  You can still use these buttons for SkyRiding but you have to add an override into your macrotext.  the mod `[flying]` is used to determine if you are flying.
+
+![image](https://github.com/user-attachments/assets/de510407-7a1f-49aa-975e-fd1a8279c7c4)
+
+
 # Manually clearing all KeyBinds
 `/run GSE_C.KeyBindings = {}`
