@@ -49,7 +49,7 @@ To call a GSE Sequence you need a `/click` line in the macro.  The format of thi
 
 **NOTE: This method will not work if there are any macro blocks in the GSE Sequence.  You need to use the KeyBinding method instead as this will only work for 1-2% of GSE Sequences.**
 
-If the macro name is the same as the GSE Sequence, GSE can update the icon as you use the sequence.  This method for using a GSE Sequence, is fraught with failure and will only work for the simplest of situations.  There is no option for GSE to create a /macro stub any longer.  You need to KeyBind a GSE Sequence instead
+There is no option for GSE to create a /macro stub any longer.  The preferred method is to KeyBind a GSE Sequence instead
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/495b68ff-7158-4c5f-be48-fdba2f4a8265)
 
