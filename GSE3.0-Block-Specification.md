@@ -12,28 +12,31 @@ There are currently 5 types of blocks.
 # Action
 An Action is simply a Lua table consisting of strings that describe what to do.  These instructions form a "Stack" that wow processes top down.
 ```
-{
-    [1] = '~~KeyPress~~',
-    [2] = '/cast [nomod] 53600',
-    [3] = '~~KeyRelease~~',
-    ['Type'] = 'Action'
-}
+ {
+            ["macro"] = "/cast 34026",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        }
 ```
-**Note:** In GSE3 There is no KeyPress or KeyRelease.  These have been converted to GSE Macro Variables.  You must include these in each block you wish them to occur in.
+
+As this was built upon GSE 3.0 there is a difference between Type and type.  `Type` relates to GSE itself and the Block type.  `type` in comparison relates to the content type.  Valid entries and attributes are those found in Action Type as part of the [SecureActionButtonTemplate](https://warcraft.wiki.gg/wiki/SecureActionButtonTemplate)
+
+
 
 # Repeat
 A Repeat block is an Action block that is repeated inside the macro or the current Loop Block.  
 ```
 {
-    [1] = '~~KeyPress~~',
-    [2] = '/cast [nomod] 53600',
-    [3] = '~~KeyRelease~~',
+    ["macro"] = "/cast 34026",
+    ["type"] = "macro"
     ['Type'] = 'Repeat',
     ['Interval'] = 3
 }
 ```
 
 In this example, if the macro had 6 lines and this was line one, this block would be automatically inserted at line 4 and then again at line 7.
+
+Note: Repeat Blocks have not yet been implemented in GSE 3.2
 
 # Pause
 A Pause Block replaces the `/click pause n' from GSE2.  It can pause for either a number of clicks or milliseconds
@@ -73,76 +76,24 @@ Loop Blocks replace the PreMacro, PostMacro and Internal Loop functions from GSE
 [1] = {
     [1] = {
         [1] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod] 24275',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
+            ["macro"] = "/cast 34026",
+            ["Type"] = "Action",
+            ["type"] = "macro"
         },
         [2] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod] 20271',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
+            ["macro"] = "/cast 3434526",
+            ["Type"] = "Action",
+            ["type"] = "macro"
         },
         [3] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod,combat] 26573',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
+            ["macro"] = "/cast 234026",
+            ["Type"] = "Action",
+            ["type"] = "macro"
         },
         [4] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod] 35395',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [5] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod,combat] 31935',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [6] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod] 35395',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [7] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod,combat] 31884',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [8] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod,@player,combat] 316958',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [9] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod] 20271',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [10] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod,combat] 26573',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [11] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod] 35395',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
-        },
-        [12] = {
-            [1] = '~~KeyPress~~',
-            [2] = '/cast [nomod,combat] 31935',
-            [3] = '~~KeyRelease~~',
-            ['Type'] = 'Action'
+            ["macro"] = "/cast 35295",
+            ["Type"] = "Action",
+            ["type"] = "macro"
         }
     },
     ['Type'] = 'Loop',
@@ -150,14 +101,13 @@ Loop Blocks replace the PreMacro, PostMacro and Internal Loop functions from GSE
     ['StepFunction'] = 'Sequential'
 },
 [2] = {
-    [1] = '~~KeyPress~~',
-    [2] = '/cast [nomod] 31935',
-    [3] = '~~KeyRelease~~',
-    ['Type'] = 'Action'
+            ["macro"] = "/cast 34026",
+            ["Type"] = "Action",
+            ["type"] = "macro"
 },
 
 ```
-In this example, the "2" block at the end is the block to be executed after the Loop is finished.  This repeats 12 Actions 3 times.
+In this example, the "2" block at the end is the block to be executed after the Loop is finished.  This repeats 4 Actions 3 times.
 
 Note: You can have loops within loops.  Each Block has a StepFunction.  The default is Sequential.  Other Step Functions are defined https://github.com/TimothyLuke/GnomeSequencer-Enhanced/wiki/GSE3:-Advanced-Loop-Step-Functions---Priority-and-Reverse-Priority
 
