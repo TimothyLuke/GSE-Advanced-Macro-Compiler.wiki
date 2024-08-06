@@ -21,7 +21,19 @@ An Action is simply a Lua table consisting of strings that describe what to do. 
 
 As this was built upon GSE 3.0 there is a difference between Type and type.  `Type` relates to GSE itself and the Block type.  `type` in comparison relates to the content type.  Valid entries and attributes are those found in Action Type as part of the [SecureActionButtonTemplate](https://warcraft.wiki.gg/wiki/SecureActionButtonTemplate)
 
+## type=
 
+The action type determines what type of thing SecureActionButtonTemplate will do on this click.
+
+- Pet Ability is for Pet skills like Claw
+- Toy for a Toybox Item
+- Macro to call another macro that exists in /macro (just enter the macros name) or enter directly some Macro commands. Note: this requires that you Keybind the GSE Sequence.
+- Item to use an item
+- Spell to use a spell
+
+## Unit Name
+
+All action types except macro need a valid unit name. The Unit Name is the target a spell can be cast on. This is mostly synonymous with the @ mods used in macro commands. player for example = [@player], focus for [@focus]. The values that can be used here are defined https://warcraft.wiki.gg/wiki/UnitId
 
 # Repeat
 A Repeat block is an Action block that is repeated inside the macro or the current Loop Block.  
