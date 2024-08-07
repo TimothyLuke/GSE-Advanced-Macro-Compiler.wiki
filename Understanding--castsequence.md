@@ -1,6 +1,7 @@
 /castsequence allows you to create a rotation of abilities to be used in normal Macros.  WOW expects that this will be on a normal macro.  `/castsequence spell1, spell2, spell3` would cycle from spell1 to spell2 to spell3 to spell1 again.  Castsequences follow all the normal rules but have modifiers to reset the cycle back to the beginning.  Here is the documentation on CastSequences 
-* http://wow.gamepedia.com/Castsequence
-* http://wow.gamepedia.com/MACRO_cast
+* https://warcraft.wiki.gg/wiki/MACRO_castsequence
+* https://warcraft.wiki.gg/wiki/MACRO_cast
+* https://warcraft.wiki.gg/wiki/Macro_conditionals
 
 This is the most important things to be aware of with castsequences lines.  **Castsequence lines will also not progress to the next spell until the current spell is cast.**  for Example `/castsequence Judgement, Templar's Verdict`  This line will get stuck as Judgement generates 2 Holy Power but Templar's Verdict needs 3 Holy Power to cast.  This line will get stuck until you have 3 Holy Power.  No matter how many times you press it, it wont do anything.
 
