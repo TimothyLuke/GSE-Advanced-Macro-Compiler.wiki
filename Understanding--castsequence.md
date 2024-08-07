@@ -31,5 +31,16 @@ A normal castsequence's behaviour is to repeat back to the beginning when you ge
 ```
 This action will cast Agony, Corruption then Shadowbolt over and over until we change targets.
 
+The key to this is that null is not a spell. Except it is an item and is an abbreviation of a spell. Sometimes Blizzard goes oh, you are trying to cast null. You must mean Nullification Barrier. Oh, you can’t cast that yet. Wait it’s a GCD ability so I will lock the rest of your macro.  As Nullification Barrier is on the GCD, so even though it’s not in your class and you don't know it, the rest of your macro can lock.
+
 # reset= not being followed with GSE
 There is a WoW but at the moment where the resets are not being respected when used in a GSE Action.  #1498 is tracking that issue.  The work around is to make an ingame macro and put the name of that macro into the GSE Action instead of the macro commands.
+
+# Why does my sequence lock
+There are two types of locks- a GCD lock and castsequence locks.
+
+If you are using /castsequence lines in your macro, there are several gotchas you MUST become familiar with. The first is it’s broken and inconsistent. You may respond but it’s always worked for me. Just wait till it starts acting weird and remember this post. Blizzard is aware of the problems; however, it is not inclined to fix them as in the scenarios they have designed castsequence for it works fine.
+
+You need to know every spell in a castsequence. If you don’t, the castsequence will get stuck. A castsequence won’t progress unless the current attempted cast succeeds. If the spell you are attempting is on cooldown or doesn’t have the resource, or the gcd is in effect, it won’t succeed and will loop back to the same point. There are generators for things like holy power or combo points, etc. If your castsequence is trying to do a finisher and you don’t have the points, it will sit there and keep trying until you do have the points.
+
+GCD locks happen when you try to cast two or more abilities simultaneously. The rules are simple first in, first served. You need to think of each line in the sequence part of your macro like the hamburger patty. There are buns above and below it and other layers around it. When you press a key, that entire stack is sent to WoW. The first GCD ability that meats the modifiers and conditions is the only one processed, irrespective of whether it’s on cooldown or not or able to be cast or not. Even putting GCD spells from other classes can lock the stack.
