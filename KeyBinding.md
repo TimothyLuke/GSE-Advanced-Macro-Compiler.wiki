@@ -24,6 +24,17 @@ Dragonflight added a special toolbar for "Sky Riding" formerly known as Dragon R
 
 ![image](https://github.com/user-attachments/assets/de510407-7a1f-49aa-975e-fd1a8279c7c4)
 
+An alternate solution is to "click" the Actionbar button corresponding to where your KeyBind used to be.  This will also work for Vehicles.
+```
+/click [flying][vehicleui][overridebar][possessbar] ActionButton2
+```
+NOte: The ActionButton2 may have a different name if you are using a mod like ElvUI or Bartender.  To find out what the name is, hover over the button and use the command `/fstack`.   After you have the name use the same command to turn off fstack.
 
-# Manually clearing all KeyBinds
+![image](https://github.com/user-attachments/assets/f8d81dc3-3636-4cd0-89b4-827de72b3d87)
+
+# Useful Commands
+## Manually clearing all KeyBinds
 `/run GSE_C.KeyBindings = {}`
+
+## Reloading KeyBinds
+`/run GSE.ReloadKeyBindings()`
