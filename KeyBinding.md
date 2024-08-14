@@ -28,7 +28,7 @@ An alternate solution is to "click" the Actionbar button corresponding to where 
 ```
 /click [flying][vehicleui][overridebar][possessbar] ActionButton2
 ```
-NOte: The ActionButton2 may have a different name if you are using a mod like ElvUI or Bartender.  To find out what the name is, hover over the button and use the command `/fstack`.   After you have the name use the same command to turn off fstack.
+Note: The ActionButton2 may have a different name if you are using a mod like ElvUI or Bartender.  To find out what the name is, hover over the button and use the command `/fstack`.   After you have the name use the same command to turn off fstack.
 
 ![image](https://github.com/user-attachments/assets/f8d81dc3-3636-4cd0-89b4-827de72b3d87)
 
