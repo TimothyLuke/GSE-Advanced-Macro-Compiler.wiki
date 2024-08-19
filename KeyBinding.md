@@ -37,12 +37,14 @@ GSE has an option on the Troubleshooting tab that will spam what mods have been 
 
 ![image](https://github.com/user-attachments/assets/55215753-4744-42c4-9594-264390276bc8)
 ![image](https://github.com/user-attachments/assets/fd6b04ec-f8cb-4f1f-98f0-a136dd6a0e8a)
+You will need to Reload your UI when you turn this on or off.
 
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
 
 # Useful Commands
 ## Manually clearing all KeyBinds
 `/run GSE_C.KeyBindings = {}`
+You will need to logout and back in after running this command.
 
 ## Reloading KeyBinds
 `/run GSE.ReloadKeyBindings()`
