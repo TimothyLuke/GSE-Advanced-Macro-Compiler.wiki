@@ -1,3 +1,4 @@
+# Track Current Spell/Step of a Sequence
 With the 3.2 build of GSE, a WeakAura can track how a sequence executes.
 
 For those who want the things, here is a sample WA:
@@ -31,4 +32,8 @@ end
 
 This shows the name of the GSE Sequence, but if you changed `name = sourceName` to `name = spellinfo. name would have the Spell name appear at the bottom of the icon instead.
 
+# Monitor Mod Keys and KeyBinds
+GSE has added an event to notify WeakAuras of the keyboard mods (Alt, Ctrl, Shift) that have been seen with each click. The `GSE_MODS_VISIBLE` sends through the GSESequenceName and the modlist.  The modlist is a table showing which mods have been seen.
+
+![image](https://github.com/user-attachments/assets/4a55b3a5-7652-4b48-bb33-1230cc814f5b)
 
