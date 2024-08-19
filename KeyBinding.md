@@ -32,6 +32,14 @@ Note: The ActionButton2 may have a different name if you are using a mod like El
 
 ![image](https://github.com/user-attachments/assets/f8d81dc3-3636-4cd0-89b4-827de72b3d87)
 
+# Troubleshooting
+GSE has an option on the Troubleshooting tab that will spam what mods have been seen when you try to use a sequence.  It prints to your default chat window and is useful in figuring out if your mod keys are getting through.
+
+![image](https://github.com/user-attachments/assets/55215753-4744-42c4-9594-264390276bc8)
+![image](https://github.com/user-attachments/assets/fd6b04ec-f8cb-4f1f-98f0-a136dd6a0e8a)
+
+There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
+
 # Useful Commands
 ## Manually clearing all KeyBinds
 `/run GSE_C.KeyBindings = {}`
