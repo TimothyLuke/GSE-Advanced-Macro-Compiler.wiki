@@ -1,4 +1,4 @@
-I thought I’d summarise the top two questions I’m getting asked pretty much multiple times each day.  Why does my spell change to X and why does my macro lock?
+Why does my spell change to X?
 
 **The spell changing to X no matter how many times I enter it.**
 
