@@ -10,6 +10,8 @@ When you open KeyBindings, you will see a list on the left of your current KeyBi
 Your Sequences are in the drop down list.  By Default it will bind for All talent loadouts however you can select that this binding only works for specific loadouts.  When you change loadouts these bindings will change.
 ![image](https://github.com/user-attachments/assets/f467e376-91a5-45b0-adc9-97bb1718d967)
 
+**Note:** *Even if you plan on using Talent Loadout specific keybinds, still set a default specialisation level keybind. WoW’s Talent API works until it doesn’t and you can be in no man’s land without a fallback.* GSE’s order of operations when you change loadouts or specialisation is that it will apply specialisation level keybinds and then overwrite/rebind the Talent Loadout level keybinds over the top.
+
 ## Controllers
 Controllers can be KeyBound in the same manner as any keyboard or mouse control.  The GamePad must be enabled in WoW via the `/Console GamePadEnable 1` command.
 
