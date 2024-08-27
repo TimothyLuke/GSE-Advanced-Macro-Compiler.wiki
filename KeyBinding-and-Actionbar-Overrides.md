@@ -51,6 +51,10 @@ While KeyBinds work they don't have the immediate feedback that the old dragging
 
 *It is worth nothing that this functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp.*
 
+You will also get Random spots where the icon is blank.
+
+https://github.com/user-attachments/assets/264f8ff8-109d-4249-9bdf-f331099d6764
+
 # Useful Commands
 ## Manually clearing all KeyBinds
 `/run GSE_C.KeyBindings = {}`
