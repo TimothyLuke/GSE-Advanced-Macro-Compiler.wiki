@@ -53,22 +53,23 @@ While KeyBinds work they don't have the immediate feedback that the old dragging
 
 You will also get Random spots where the icon is blank.
 
+The last step that needs to happen is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick
+
+*eg To bind ActionButton2 to the normal 2 key
+run these two commands to update the bind and save it
+```
+/run SetBindingClick("2", "ActionButton2", _G["ActionButton2"])
+/run SaveBindings(1)
+```
+*Note* `/run SaveBindings(1)` can save per character as `/run SaveBindings(2)`
+
+
 https://github.com/user-attachments/assets/264f8ff8-109d-4249-9bdf-f331099d6764
 ## Troubleshooting Overrides
 ### Sequence not firing
 - Install the WeakAuras found at https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence
 -- If the WeakAuras are triggering then the issues is ActionButtonKeyDown is set to true.  Go to Troubleshooting and untick this.
 -- If the WeakAuras are not triggering then its a KeyBinding Issue
-
-If you have custom bindings for your actionbar and the key doesn't correspond you may need to manually set a KeyBinding link  
-
-*eg ActionButton2 is not KeyBound to the normal 2 but instead bound to h*
-run these two commands to update the bind and save it
-```
-/run SetBindingClick("h", "ActionButton2", _G["ActionButton2"])
-/run SaveBindings()
-```
-*Note* `/run SaveBindings()` can save per character as `/run SaveBindings(2)`
 
 # Useful Commands
 ## Manually clearing all KeyBinds
