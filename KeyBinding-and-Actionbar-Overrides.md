@@ -72,6 +72,9 @@ https://github.com/user-attachments/assets/264f8ff8-109d-4249-9bdf-f331099d6764
 -- If the WeakAuras are triggering then the issues is ActionButtonKeyDown is set to true.  Go to Troubleshooting and untick this.
 -- If the WeakAuras are not triggering then its a KeyBinding Issue
 
+### Some vehicles use the "Override Bar" not the Vehicle bar
+- Leave the following in your sequences to trigger the Override Bar.  `/click [overridebar] OverrideActionBarButton1` Change the number at the end for the corresponding OverrideActionBarButton.  Again use /fstack to find its name
+
 # Useful Commands
 ## Manually clearing all KeyBinds
 `/run GSE_C.KeyBindings = {}`
