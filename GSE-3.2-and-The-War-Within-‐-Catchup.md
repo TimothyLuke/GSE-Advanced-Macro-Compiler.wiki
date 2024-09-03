@@ -54,7 +54,7 @@ There is no option for GSE to create a /macro stub any longer.  The preferred me
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/495b68ff-7158-4c5f-be48-fdba2f4a8265)
 
 # KeyBinding
-You don't need to use the /macro stub anymore.  You can directly Keybind a GSE Sequence.  This is required if you are using any Macro Blocks instead of using a /macro stub. See https://discord.com/channels/@me/1266230553703874701/1267659574635270246 FOr more information.
+You don't need to use the /macro stub anymore.  You can directly Keybind a GSE Sequence.  This is required if you are using any Macro Blocks instead of using a /macro stub. See https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/KeyBinding-and-Actionbar-Overrides For more information.
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/b6146627-c080-4062-aaf4-3c7a1c096fb2)
 
