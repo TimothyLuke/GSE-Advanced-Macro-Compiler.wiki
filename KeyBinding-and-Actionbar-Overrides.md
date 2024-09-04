@@ -46,7 +46,7 @@ You will need to Reload your UI when you turn this on or off.
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
 
 # Actionbar Overrides
-While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead.
+While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *NOte: this will not work for ElvUI, ConsolePort, Dominos or Bartender or any mod that replaces or changes the default WoW Actionbars.*
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
