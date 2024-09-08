@@ -1,3 +1,5 @@
+GSE has two modes that can be used to activate a GSE Sequence.  Each mode requires you to make choices about how your UI is going to operate.  Your choices on these modes will also affect all characters.  For example if you Keybind 2 on one character and then set an Actionbar override for another with the key of 2 as its bind you will find that you have to keep setting things up.  Both modes have plusses and minuses so read through this fully before starting.
+
 # Keybinding
 Keybinding was added in GSE with in The War Within.  Basically Blizzard changed the rules with TWW.  The short version is the new rule is that you cannot have a macro (like on your actionbar) call another macro (like a GSE Sequence).  What you need to instead, is KeyBind the GSE Sequence directly.
 
