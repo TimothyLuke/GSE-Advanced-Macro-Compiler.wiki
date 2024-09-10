@@ -36,7 +36,8 @@ The action type determines what type of thing SecureActionButtonTemplate will do
 All action types except macro need a valid unit name. The Unit Name is the target a spell can be cast on. This is mostly synonymous with the @ mods used in macro commands. player for example = [@player], focus for [@focus]. The values that can be used here are defined https://warcraft.wiki.gg/wiki/UnitId
 
 # Repeat
-A Repeat block is an Action block that is repeated inside the macro or the current Loop Block.  
+A Repeat block is an Action block that is repeated inside the macro or the current Loop Block.  Repeat blocks are included on all child containers (Sub loops, If blocks).  That are not included in parent containers.
+![image](https://github.com/user-attachments/assets/3b071757-2008-49d6-ad3f-0965c74c2016)
 ```
 {
     ["macro"] = "/cast 34026",
@@ -45,10 +46,370 @@ A Repeat block is an Action block that is repeated inside the macro or the curre
     ['Interval'] = 3
 }
 ```
-
 In this example, if the macro had 6 lines and this was line one, this block would be automatically inserted at line 4 and then again at line 7.
 
-Note: Repeat Blocks have not yet been implemented in GSE 3.2
+## Simple Repeat Example
+```
+{
+    ["Actions"] = {
+        [1] = {
+            ["macro"] = "1",
+            ["type"] = "macro",
+            ["Type"] = "Action"
+        },
+        [2] = {
+            ["macro"] = "x",
+            ["type"] = "macro",
+            ["Interval"] = "2",
+            ["Type"] = "Repeat"
+        },
+        [3] = {
+            ["macro"] = "2",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [4] = {
+            ["macro"] = "3",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [5] = {
+            ["macro"] = "4",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [6] = {
+            ["macro"] = "5",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        }
+    },
+    ["InbuiltVariables"] = {
+        
+    }
+}
+```
+Creates the following Compiled Template
+```
+{
+    [1] = {
+        ["macro"] = "1",
+        ["type"] = "macro"
+    },
+    [2] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [3] = {
+        ["macro"] = "2",
+        ["type"] = "macro"
+    },
+    [4] = {
+        ["macro"] = "3",
+        ["type"] = "macro"
+    },
+    [5] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [6] = {
+        ["macro"] = "4",
+        ["type"] = "macro"
+    },
+    [7] = {
+        ["macro"] = "5",
+        ["type"] = "macro"
+    },
+    [8] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    }
+}
+```
+## Repeat Example with a Child Loop
+```
+{
+    ["Actions"] = {
+        [1] = {
+            ["macro"] = "1",
+            ["type"] = "macro",
+            ["Type"] = "Action"
+        },
+        [2] = {
+            ["macro"] = "x",
+            ["type"] = "macro",
+            ["Type"] = "Repeat",
+            ["Interval"] = "2"
+        },
+        [3] = {
+            ["macro"] = "2",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [4] = {
+            ["macro"] = "3",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [5] = {
+            ["macro"] = "4",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [6] = {
+            ["macro"] = "5",
+            ["Type"] = "Action",
+            ["type"] = "macro"
+        },
+        [7] = {
+            [1] = {
+                ["macro"] = "A",
+                ["Type"] = "Action",
+                ["type"] = "macro"
+            },
+            [2] = {
+                ["macro"] = "B",
+                ["Type"] = "Action",
+                ["type"] = "macro"
+            },
+            [3] = {
+                ["macro"] = "C",
+                ["Type"] = "Action",
+                ["type"] = "macro"
+            },
+            [4] = {
+                ["macro"] = "D",
+                ["Type"] = "Action",
+                ["type"] = "macro"
+            },
+            [5] = {
+                ["macro"] = "E",
+                ["Type"] = "Action",
+                ["type"] = "macro"
+            },
+            ["Type"] = "Loop",
+            ["Repeat"] = 2,
+            ["StepFunction"] = "ReversePriority"
+        }
+    },
+    ["InbuiltVariables"] = {
+        
+    }
+}
+```
+correctly inserts x in to the subtables
+```
+{
+    [1] = {
+        ["macro"] = "1",
+        ["type"] = "macro"
+    },
+    [2] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [3] = {
+        ["macro"] = "2",
+        ["type"] = "macro"
+    },
+    [4] = {
+        ["macro"] = "3",
+        ["type"] = "macro"
+    },
+    [5] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [6] = {
+        ["macro"] = "4",
+        ["type"] = "macro"
+    },
+    [7] = {
+        ["macro"] = "5",
+        ["type"] = "macro"
+    },
+    [8] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [9] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [10] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [11] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [12] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [13] = {
+        ["macro"] = "C",
+        ["type"] = "macro"
+    },
+    [14] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [15] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [16] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [17] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [18] = {
+        ["macro"] = "D",
+        ["type"] = "macro"
+    },
+    [19] = {
+        ["macro"] = "C",
+        ["type"] = "macro"
+    },
+    [20] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [21] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [22] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [23] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [24] = {
+        ["macro"] = "E",
+        ["type"] = "macro"
+    },
+    [25] = {
+        ["macro"] = "D",
+        ["type"] = "macro"
+    },
+    [26] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [27] = {
+        ["macro"] = "C",
+        ["type"] = "macro"
+    },
+    [28] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [29] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [30] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [31] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [32] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [33] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [34] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [35] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [36] = {
+        ["macro"] = "C",
+        ["type"] = "macro"
+    },
+    [37] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [38] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [39] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [40] = {
+        ["macro"] = "D",
+        ["type"] = "macro"
+    },
+    [41] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [42] = {
+        ["macro"] = "C",
+        ["type"] = "macro"
+    },
+    [43] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [44] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [45] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    },
+    [46] = {
+        ["macro"] = "E",
+        ["type"] = "macro"
+    },
+    [47] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [48] = {
+        ["macro"] = "D",
+        ["type"] = "macro"
+    },
+    [49] = {
+        ["macro"] = "C",
+        ["type"] = "macro"
+    },
+    [50] = {
+        ["macro"] = "x",
+        ["type"] = "macro"
+    },
+    [51] = {
+        ["macro"] = "B",
+        ["type"] = "macro"
+    },
+    [52] = {
+        ["macro"] = "A",
+        ["type"] = "macro"
+    }
+}
+```
 
 # Pause
 A Pause Block replaces the `/click pause n' from GSE2.  It can pause for either a number of clicks or milliseconds
