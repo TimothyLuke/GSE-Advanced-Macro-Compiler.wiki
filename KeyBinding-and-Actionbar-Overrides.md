@@ -55,6 +55,7 @@ While KeyBinds work they don't have the immediate feedback that the old dragging
 The ElvUI/ConsolePort version has some benefits over standard action bars.
 - GSE Logo to show it's ready.  Normal Actionbars can sometimes show an Empty slot.
 - All forms including override bar and vehicles supported. These two forms are hit-and-miss with normal Actionbars.
+
 The ElvUI/ConsolePort version has the following known limitations
 - When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat.
 
