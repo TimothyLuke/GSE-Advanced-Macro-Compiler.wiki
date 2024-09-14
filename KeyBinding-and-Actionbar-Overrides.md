@@ -69,10 +69,10 @@ run these two commands to update the bind and save it
 *Note* `/run SaveBindings(1)` can save per character as `/run SaveBindings(2)`
 
 - Normal Actionbar Example
-https://github.com/user-attachments/assets/264f8ff8-109d-4249-9bdf-f331099d6764
+[![Watch the video]](https://github.com/user-attachments/assets/264f8ff8-109d-4249-9bdf-f331099d6764)
 
 - ElvUI Actionbar Example
-https://github.com/user-attachments/assets/fe885f67-b99a-4e77-9fdc-44960789b407
+[![Watch the video]](https://github.com/user-attachments/assets/fe885f67-b99a-4e77-9fdc-44960789b407)
 
 ## Troubleshooting Overrides
 ### Sequence not firing
