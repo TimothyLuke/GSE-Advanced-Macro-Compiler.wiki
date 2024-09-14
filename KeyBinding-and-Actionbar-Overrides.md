@@ -48,11 +48,11 @@ You will need to Reload your UI when you turn this on or off.
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
 
 # Actionbar Overrides
-While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI and ConsolePort. This will not work for ConsolePort, Dominos or Bartender ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
+While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
-The ElvUI/ConsolePort version has some benefits over standard action bars.
+The ElvUI/ConsolePort/Bartender4 version has some benefits over standard action bars.
 - GSE Logo to show it's ready.  Normal Actionbars can sometimes show an Empty slot.
 - All forms including override bar and vehicles supported. These two forms are hit-and-miss with normal Actionbars.
 
