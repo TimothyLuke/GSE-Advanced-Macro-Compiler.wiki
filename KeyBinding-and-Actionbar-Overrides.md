@@ -52,11 +52,13 @@ While KeyBinds work they don't have the immediate feedback that the old dragging
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
-*It is worth nothing that this functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp.*
+The ElvUI version has some benefits over standard action bars.
+- GSE Logo to show it's ready.  Normal Actionbars can sometimes show an Empty slot.
+- All forms including override bar and vehicles supported. These two forms are hit-and-miss with normal Actionbars.
 
-You will also get Random spots where the icon is blank.
+*It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp.*
 
-The last step that needs to happen is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick
+The last step that may need to happen is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick
 
 *eg To bind ActionButton2 to the normal 2 key
 run these two commands to update the bind and save it
@@ -66,8 +68,12 @@ run these two commands to update the bind and save it
 ```
 *Note* `/run SaveBindings(1)` can save per character as `/run SaveBindings(2)`
 
-
+- Normal Actionbar Example
 https://github.com/user-attachments/assets/264f8ff8-109d-4249-9bdf-f331099d6764
+
+- ElvUI Actionbar Example
+https://github.com/user-attachments/assets/fe885f67-b99a-4e77-9fdc-44960789b407
+
 ## Troubleshooting Overrides
 ### Sequence not firing
 - Install the WeakAuras found at https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence
