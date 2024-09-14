@@ -52,13 +52,15 @@ While KeyBinds work they don't have the immediate feedback that the old dragging
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
-The ElvUI version has some benefits over standard action bars.
+The ElvUI/ConsolePort version has some benefits over standard action bars.
 - GSE Logo to show it's ready.  Normal Actionbars can sometimes show an Empty slot.
 - All forms including override bar and vehicles supported. These two forms are hit-and-miss with normal Actionbars.
+The ElvUI/ConsolePort version has the following known limitations
+- When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat.
 
 *It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp.*
 
-The last step that may need to happen if you are using normal Actionbars is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick 
+The last step that may need to happen if you are using normal Actionbars is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick. 
 
 *eg To bind ActionButton2 to the normal 2 key
 run these two commands to update the bind and save it
