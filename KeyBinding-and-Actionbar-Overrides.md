@@ -48,7 +48,7 @@ You will need to Reload your UI when you turn this on or off.
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
 
 # Actionbar Overrides
-While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars and ElvUI. This will not work for ConsolePort, Dominos or Bartender ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
+While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI and ConsolePort. This will not work for ConsolePort, Dominos or Bartender ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
@@ -58,7 +58,7 @@ The ElvUI version has some benefits over standard action bars.
 
 *It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp.*
 
-The last step that may need to happen is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick
+The last step that may need to happen if you are using normal Actionbars is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick 
 
 *eg To bind ActionButton2 to the normal 2 key
 run these two commands to update the bind and save it
@@ -73,6 +73,10 @@ run these two commands to update the bind and save it
 
 - ElvUI Actionbar Example
 [![Watch the video]](https://github.com/user-attachments/assets/fe885f67-b99a-4e77-9fdc-44960789b407)
+
+- ConsolePort Example
+https://github.com/user-attachments/assets/70826a88-b75f-4e92-9792-2aeda4efb332
+
 
 ## Troubleshooting Overrides
 ### Sequence not firing
