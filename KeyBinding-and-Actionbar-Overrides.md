@@ -57,11 +57,11 @@ The ElvUI/ConsolePort/Bartender4 version has some benefits over standard action 
 - All forms including override bar and vehicles supported. These two forms are hit-and-miss with normal Actionbars.
 
 The ElvUI/ConsolePort/Bartender4 version has the following known limitations
-- When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat.
+- When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat._  **The work around for this for Dungeons like Dawnbreaker is to switch to Steadyflight at the beginning of the dungeon.**_
 
 *It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp.*
 
-The last step that may need to happen if you are using normal Actionbars is that your keybindings need to be changed once off from SetBinding (Default) to SetBindingClick. 
+The last step that may needed if the Override doesn't immediately work after checking the value of ActionButtonUseKeyDown. You may need to change your bindings as a once off from SetBinding (Default) to SetBindingClick. If this is saved with /run SaveBindings(1) it will apply to all characters.  If saved per character instead it will need to be done for each character.
 
 *eg To bind ActionButton2 to the normal 2 key
 run these two commands to update the bind and save it
