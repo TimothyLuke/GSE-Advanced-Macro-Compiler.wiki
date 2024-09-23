@@ -11,7 +11,7 @@ end
 
 Function variables use the WoW API for things like "am I of this race" or "in this covenant".  As they are programming code, they can return any Lua datatype, but the most common use is to return a string.  The exception to this is Binary functions.  To use an IF block, a function variable has to be present, returning a binary `true` or `false` value.
 
-**Note:** _Variables are not able to be checked in combat.  WoW has a couple of anti-botting provisions.  A mod can either cast a preset list of spells and abilities (like GSE) but when it looks at combo points or mana or target health or any of those extremely useful things to know in combat, it is then reduced to only being able to draw pretty pictures on the screen (Like WeakAuras) and can no longer cast spells._
+**Note:** _Variables are not able to be checked in combat.  WoW has a couple of anti-botting provisions.  A mod can either cast a preset list of spells and abilities (like GSE) but when it looks at combo points or mana or target health or any of those extremely useful things to know in combat, it is then reduced to only being able to draw pretty pictures on the screen (like WeakAuras) and can no longer cast spells._
 
 ```
 function() 
