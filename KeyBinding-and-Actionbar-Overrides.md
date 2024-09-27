@@ -33,7 +33,7 @@ An alternate solution is to "click" the Actionbar button corresponding to where 
 ```
 /click [flying][vehicleui][overridebar][possessbar] ActionButton2
 ```
-Note: The ActionButton2 may have a different name if you are using a mod like ElvUI or Bartender.  To find out what the name is, hover over the button and use the command `/fstack`.   After you have the name use the same command to turn off fstack.
+Note: The ActionButton2 may have a different name if you are using a mod like ElvUI or Bartender.  To find out what the name is, hover over the button and use the command `/fstack`.  After you have the name use the same command to turn off fstack.
 
 ### /fstack
 ![image](https://github.com/user-attachments/assets/f8d81dc3-3636-4cd0-89b4-827de72b3d87)
@@ -48,7 +48,7 @@ You will need to Reload your UI when you turn this on or off.
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
 
 # Actionbar Overrides
-While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
+While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  Use the [/fstack command](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/KeyBinding-and-Actionbar-Overrides#fstack) to find the actionbar button. This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
@@ -58,8 +58,15 @@ The ElvUI/ConsolePort/Bartender4 version has some benefits over standard action 
 
 The ElvUI/ConsolePort/Bartender4 version has the following known limitations
 - When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat._  **The work around for this for Dungeons like Dawnbreaker is to switch to Steadyflight at the beginning of the dungeon.**_
+- Main Actionbar Paging - Rogue and Druid
+When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) you need to disable paging on the main actionbar.  This mainly affects Rogues and Druids.  To turn off actionbar paging clear the Paging box (eg: ElvUI Settings -> ActionBars _> Player Bards -> 1 -> Bar Settings -> Action Paging
 
-*It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp (ActionButtonUseKeyDown Disabled on the Troubleshooting tab).*
+![image](https://github.com/user-attachments/assets/f76bbd87-f24d-4454-8c85-ec0cca91cb1f)
+
+There will be a similar setting in ConsolePort and Bartender4
+
+## CVar ActionButtonUseKeyDown must be false
+It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp (ActionButtonUseKeyDown Disabled on the Troubleshooting tab).*
 
 The last step that may needed if the Override doesn't immediately work after checking the value of ActionButtonUseKeyDown. You may need to change your bindings as a once off from SetBinding (Default) to SetBindingClick. If this is saved with /run SaveBindings(1) it will apply to all characters.  If saved per character instead it will need to be done for each character.
 
