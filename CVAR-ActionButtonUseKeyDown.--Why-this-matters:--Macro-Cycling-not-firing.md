@@ -1,5 +1,10 @@
+# GSE 3.2
+The War Within has changed this again.  If using Actionbar Overrides the value of ActionButtonUseKeyDown must be false.  The impact of CVAR ActionButtonUseKeyDown on GSE outside this is limited as you can only /click other buttons now that are not running macrotext commands.
+
+# GSE 3.1 or Earlier
 GSE works best when WoW is set to operate the instant when you press the key (KeyDown). Now from TBC to the launch of Dragonflight, this didn’t matter but Blizzard now requires mods to specify which mode (KeyUp or KeyDown) they will use. This has an impact on mods and macros and is something you will need to understand. GSE will be defaulting to KeyDown to operate as it always has.  The symptom that your UI is in one mode and GSE is setup for the other is you click the button and nothing happens. The icon updates but the spells doesn’t get cast.  
 
+# Impact of CVAR ActionButtonUseKeyDown on /click command
 GSE depends on the WoW macro /click command and how that command works is different completely for KeyUp and KeyDown. Once loaded GSE can listen for that setting to change but on load that setting is not always available so it goes with what it was last set to.
 
 This setting is stored server side. Uninstalling and reinstalling just puts you back exactly where you were. Until you fix the problem you can uninstall and reinstall 100000 times and nothing will change.
@@ -42,3 +47,6 @@ When you login to a character for the first time on 3.1.17 it will reset all the
 
 ## 3.1.19
 3.1.19 also manages the /click command in templates and auto adjusts it depending on the value of ActionButtonUseKeyDown 
+
+## 3.2.14
+Actionbar Overrides require CVAR ActionButtonUseKeyDown to be false ie using KeyUp mode instead of KeyDown.
