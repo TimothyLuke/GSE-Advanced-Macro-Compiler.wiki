@@ -12,7 +12,7 @@ I have seen people saying the work around is /use.  /use is for items /cast is f
 
 Before you really freak out you can do some simple tests.  Take a spell you are trying to add to your macro and do the following: (You will need to turn off stuff like ElvUI for this to work)
 
-`/run print(GSE.Dump(C_Spell.GetSpellInfo(“Shadow Mend”)))`
+`/run print(GSE.Dump(C_Spell.GetSpellInfo("Shadow Mend")))`
 
 This will return a bunch of stuff but the last number is the spell id.  For the sake of the excercise I’m going to use 1234
 
