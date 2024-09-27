@@ -1,4 +1,4 @@
-Why does my spell change to X?
+# Why does my spell change to X?
 
 **The spell changing to X no matter how many times I enter it.**
 
@@ -10,20 +10,21 @@ What this also means is that we can write a macro to work across specs now.  Whe
 
 I have seen people saying the work around is /use.  /use is for items /cast is for spells.  This becomes more important when /use is matched up with itemid’s and equipment slots not spellid’s.  
 
+# Testing Base Spells
 Before you really freak out you can do some simple tests.  Take a spell you are trying to add to your macro and do the following: (You will need to turn off stuff like ElvUI for this to work)
 
-`/run print(GSE.Dump(C_Spell.GetSpellInfo("Shadow Mend")))`
+`/dump C_Spell.GetSpellInfo("Shadow Mend")`
 
 This will return a bunch of stuff but the last number is the spell id.  For the sake of the excercise I’m going to use 1234
 
-`/run print(FindBaseSpellByID(1234))`
+`/dump FindBaseSpellByID(1234)`
 
 This will return a different spell id if it is an update to a base spell.  If it returns nothing then this is the base spell - for examples sake I’m going to use 9876
 
-`/run print(GSE.Dump(C_Spell.GetSpellInfo(9876)))`
+`/dump C_Spell.GetSpellInfo(9876)`
 This will then return Flash Heal.
 
 `/cast Flash Heal` will cast instead `Shadow Mend` if I am shadow spec'd.
 
-*Note these numbers aren’t the right ones as it’s 5am where I am and I’m on a phone. You can do this with any spell but to go from a name to an if in the first step you need to know the spell.  If you are in disc and go getspellinfo(shadowmend) it won’t work as you don’t know shadow mend.*
+*Note these numbers aren’t the right ones. You can do this with any spell but to go from a name to an id in the first step, you need to know the spell ie it needs to be in your spellbook.
 
