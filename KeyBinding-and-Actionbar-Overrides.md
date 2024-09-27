@@ -108,3 +108,11 @@ You will need to logout and back in after running this command.
 
 ## Reloading KeyBinds
 `/run GSE.ReloadKeyBindings()`
+
+## Manually Creating a KeyBind (Useful for Classic Variants)
+Cata Classic and SoD were updated with Retails restricted Macrotext limitations.  The decision was made not to update Classic with 3.2.xx as it would break all existing sequences.  To use GSE 3.1.69 with Classic now you need to bind the Sequence directly.  The following commands will do this for you.
+```
+/run SetBindingClick("2", "GSESequence", _G["GSESequence"])
+/run SaveBindings(2)
+```
+From this example `"2"` is the key to bind, `"GSESequence"` is the name of the sequence to bind and `SaveBindings(2)` means to save to your characters keybindings.
