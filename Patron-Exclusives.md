@@ -1,0 +1,26 @@
+
+GSE exists because of its Patron's support.  To say thank you the following quality of life improvements are part of the GSE Patron Build available from the GSE Discord.  GSE will run without these, they just make things easier.  To become a GSE Patron visit https://patreon.com/TimothyLuke
+
+# GSE 3.2 Patron Exclusives
+## Combined Export
+GSE Patrons can combine a collection of these to export a group of things as one import.
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/8de4183e-a5a3-4652-ac20-d1bf2b5e656c)
+
+## Autocomplete
+Pressing the Tab key on the Spell or Macro box will popup known spells and known variables.
+![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/40920293-8976-44cd-9da5-1f80a546174e)
+
+## Raw Edit
+Originally a debugging tool, Raw Edit is one of those quality of life features that is available for Patrons.
+![image](https://github.com/user-attachments/assets/4e442efb-5055-4821-a51b-77a463986a2d)
+
+## Import Dragonflight Sequences
+There is a lot of change to sequences between GSE 3.1 and 3.2.  The upgrade and installation process will try to convert what is in your GSE.lua file but importing old sequences will be part of the Patron Exclusives after that.  Part of this is as a thank you.  The other is that if something goes wrong, Patrons have extra avenues for support.
+
+# GSE 3.1 Patron Exclusives
+## /gse retro
+The 3.1 GSE build has a mode where a GSE 2 sequence can be imported and new GSE 2 sequences can be written and converted to GSE 3.
+
+## Raw Edit
+Originally a debugging tool, Raw Edit is one of those quality of life features that is available for Patrons.
+![image](https://github.com/user-attachments/assets/4e442efb-5055-4821-a51b-77a463986a2d)
