@@ -17,6 +17,10 @@ Originally a debugging tool, Raw Edit is one of those quality of life features t
 ## Import Dragonflight Sequences
 There is a lot of change to sequences between GSE 3.1 and 3.2.  The upgrade and installation process will try to convert what is in your GSE.lua file but importing old sequences will be part of the Patron Exclusives after that.  Part of this is as a thank you.  The other is that if something goes wrong, Patrons have extra avenues for support.
 
+## Select Action Icon
+With GSE 3.2.15 the ability for Patrons to specify an icon for an action was added.(https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/issues/1621)
+![image](https://github.com/user-attachments/assets/4c4adb19-2fbf-448a-843a-b71dfc4170ef)
+
 # GSE 3.1 Patron Exclusives
 ## /gse retro
 The 3.1 GSE build has a mode where a GSE 2 sequence can be imported and new GSE 2 sequences can be written and converted to GSE 3.
