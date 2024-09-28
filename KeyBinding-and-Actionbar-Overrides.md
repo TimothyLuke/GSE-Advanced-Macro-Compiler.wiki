@@ -61,7 +61,7 @@ The ElvUI/ConsolePort/Bartender4 version has the following known limitations
 - Main Actionbar Paging - Rogue and Druid
 When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) you need to disable paging on the main actionbar.  This mainly affects Rogues and Druids.  To turn off actionbar paging clear the Paging box (eg: ElvUI Settings -> ActionBars _> Player Bards -> 1 -> Bar Settings -> Action Paging
 
-![image](https://github.com/user-attachments/assets/f76bbd87-f24d-4454-8c85-ec0cca91cb1f)
+![image](https://github.com/user-attachments/assets/24454684-3ccd-40ba-9523-fe84bbaaba33)
 
 There will be a similar setting in ConsolePort and Bartender4
 
