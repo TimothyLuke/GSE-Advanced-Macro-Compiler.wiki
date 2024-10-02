@@ -515,7 +515,7 @@ The Block itself looks like the following.  The first set of actions is the True
             ["Type"] = "Action"
         }
     },
-    ["Variable"] = "=GSE.V['MyVariable]()",
+    ["Variable"] = "=GSE.V.MyVariable()",
     ["Type"] = "If"
 }
 ```
