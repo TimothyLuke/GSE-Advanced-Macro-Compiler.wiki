@@ -107,8 +107,15 @@ end
 Check if a Spell is known.  This takes either an ID or a Spell Name
 ```
 function(spellID)
+    if not spellID then 
+        return false
+    end
     local SpellBookSlot = C_SpellBook.FindSpellBookSlotForSpell(spellID)
-    return SpellBookSlot > 0
+    if SpellBookSlot then
+        return SpellBookSlot > 0
+    else
+        return false
+    end
 end
 ```
 
