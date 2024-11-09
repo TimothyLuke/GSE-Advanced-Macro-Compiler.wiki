@@ -28,5 +28,5 @@ This will then return Flash Heal.
 
 `/cast Flash Heal` will cast instead `Shadow Mend` if I am shadow spec'd.
 
-*Note these numbers aren’t the right ones. You can do this with any spell but to go from a name to an id in the first step, you need to know the spell ie it needs to be in your spellbook.
+*Note these numbers aren’t the right ones. You can do this with any spell but to go from a name to an id in the first step, you need to know the spell ie it needs to be in your spellbook.  You can also look the SpellID up by looking at the URL of a spell on WoWHead eg https://www.wowhead.com/spell=292040/shadow-mend the 292040 is the SpellID for Shadow Mend.
 
