@@ -34,7 +34,7 @@ Variables are chunks of Lua programming code that return either a string or a bo
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/8f6c6ae8-43ac-4487-ad79-0119f9f9c52c)
 
-Boolean functions allow the ability to do If blocks in the editor, while String variables can be referenced in Sequences by putting the Implementation Link into the sequence Spell or Unit box.  
+Boolean functions allow the ability to do If blocks in the editor, while String variables can be referenced in Sequences by putting the Implementation Link into the sequence Spell or Unit box.  To use a variable within a Macro block, put the variable on its own line.  The variable will need to return the entire command in this setup.
 
 ![image](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/assets/573717/4acbd234-d3e4-4104-b9ba-3d532bcf3605)
 
