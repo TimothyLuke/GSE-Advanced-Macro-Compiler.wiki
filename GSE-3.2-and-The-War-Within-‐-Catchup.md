@@ -24,7 +24,7 @@ The action type determines what type of thing SecureActionButtonTemplate will do
 The Unit Name is the target a spell can be cast on.  This is mostly synonymous with the @ mods used in macro commands.  player for example = [@player], focus for [@focus].  The values that can be used here are defined [https://warcraft.wiki.gg/wiki/UnitId](https://warcraft.wiki.gg/wiki/UnitId)
 
 ### @cursor workaround.
-Now @cursor does not have a replacement that can be used with Spell or Items types.  You have to use a macro block with the commands for this.
+Now @cursor does not have a replacement that can be used with Spell or Items types.  You have to use a macro block with the commands for this or call out to a Macro from /macro.
 
 ## Spell/Item/Macro/Toy/Pet Ability
 The thing you actually want to do.  In the case of spells these are stored as their ID to allow for translation between languages.  For items, these can be the item name or the [https://warcraft.wiki.gg/wiki/Equipment_slot](Paperdoll Slot).  In the future, items might also store their ID to allow for translation between languages.
