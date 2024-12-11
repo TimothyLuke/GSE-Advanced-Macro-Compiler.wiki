@@ -58,12 +58,11 @@ The ElvUI/ConsolePort/Bartender4 version has some benefits over standard action 
 
 The ElvUI/ConsolePort/Bartender4 version has the following known limitations
 - When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat._  **The work around for this for Dungeons like Dawnbreaker is to switch to Steadyflight at the beginning of the dungeon.**_
-- Main Actionbar Paging - Rogue and Druid
-When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) you need to disable paging on the main actionbar.  This mainly affects Rogues and Druids.  To turn off actionbar paging clear the Paging box (eg: ElvUI Settings -> ActionBars _> Player Bards -> 1 -> Bar Settings -> Action Paging
 
-![image](https://github.com/user-attachments/assets/24454684-3ccd-40ba-9523-fe84bbaaba33)
+## Main Actionbar Paging - Rogue and Druid
+When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) and playing on a class that pages an action bar like Druids and Roguesto specify that a bind should happen on a specific page Look for Paging in ElvUI's options or State Configuration in BarTender 
 
-There will be a similar setting in ConsolePort and Bartender4
+![image](https://github.com/user-attachments/assets/9d356402-9702-413e-86d5-90c91adf6ac1)
 
 ## CVar ActionButtonUseKeyDown must be false
 It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp (ActionButtonUseKeyDown Disabled on the Troubleshooting tab).*
