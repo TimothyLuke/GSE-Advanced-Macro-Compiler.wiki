@@ -60,7 +60,7 @@ The ElvUI/ConsolePort/Bartender4 version has the following known limitations
 - When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat._  **The work around for this for Dungeons like Dawnbreaker is to switch to Steadyflight at the beginning of the dungeon.**_
 
 ## Main Actionbar Paging - Rogue and Druid
-When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) and playing on a class that pages an action bar like Druids and Roguesto specify that a bind should happen on a specific page Look for Paging in ElvUI's options or State Configuration in BarTender 
+When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) and playing on a class that pages an action bar, like Druids and Rogues, to specify that a bind should happen on a specific page Look for Paging in ElvUI's options or State Configuration in BarTender 
 
 ![image](https://github.com/user-attachments/assets/9d356402-9702-413e-86d5-90c91adf6ac1)
 
