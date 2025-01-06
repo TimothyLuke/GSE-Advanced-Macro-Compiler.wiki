@@ -33,9 +33,6 @@ This action will cast Agony, Corruption then Shadowbolt over and over until we c
 
 The key to this is that null is not a spell. Except it is an item and is an abbreviation of a spell. Sometimes Blizzard goes oh, you are trying to cast null. You must mean Nullification Barrier. Oh, you can’t cast that yet. Wait it’s a GCD ability so I will lock the rest of your macro.  As Nullification Barrier is on the GCD, so even though it’s not in your class and you don't know it, the rest of your macro can lock.
 
-# reset= not being followed with GSE
-There is a WoW but at the moment where the resets are not being respected when used in a GSE Action.  #1498 is tracking that issue.  The work around is to make an ingame macro and put the name of that macro into the GSE Action instead of the macro commands.
-
 # Why does my sequence lock
 There are two types of locks- a GCD lock and castsequence locks.
 
