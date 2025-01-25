@@ -21,7 +21,7 @@ Blizzard allows macros to perform limited logic but has the following unbreakabl
 
 # How does GSE Operate
 1. User Creates or Imports a Sequence (with optional supporting macros and variables.)
-2. GSE creates an invisible button with the name of the Sequence.  The name of this button has to be unique and cannot be a generic term like PVP as this will conflict with other addons.  This button has a sequence of commands or spells and at each hardware event GSE sends the current set of commands to WoW to execute and moves on to the next set of commands.  When the button reaches the end of the list is at the end it returns to the first item and continues until combat is finished.  
+2. GSE creates an invisible button with the name of the Sequence.  The name of this button has to be unique and cannot be a generic term like PVP as this will conflict with other addons.  This button has a sequence of commands or spells, and at each hardware event, GSE sends the current set of commands to WoW to execute and moves on to the next set of commands.  When the button reaches the end of the list is at the end it returns to the first item and continues until combat is finished.  
 3. Every time you zone, exit combat, change target while out of combat, enter or exit PVP, enter or exit a dungeon, scenario, raid or battleground, GSE checks the configuration tab and recompiles the sequence incorporating the current values of any variables.  This allows for different setups in raids vs PVP, for example.
 
 # Why is GSE not considered as Automation
