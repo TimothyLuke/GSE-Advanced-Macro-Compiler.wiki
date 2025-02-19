@@ -3,7 +3,8 @@ GSE is an addon that allows the user to create a sequence of complicated macros.
 # Terminology
 Throughout this wiki, the following terms have the following meaning.
 * **Macro** - A macro is a set of commands stored in /macro
-* **Sequence** - A collection of actions stored as [blocks](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/GSE-3.2-Block-Specification).    Each block contains different things.  The most common is an Action Block containing [macro commands](https://warcraft.wiki.gg/wiki/Macro_commands) or spell references.
+* **Macrotext** - A Button in your UI that has been programmed to ask WoW to execute a series of macro commands when it is clicked.  This isn't a macro but uses the same commands a macro is written in.  
+* **Sequence** - A collection of actions stored as [blocks](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/GSE-3.2-Block-Specification).    Each block contains different things.  The most common is an Action Block containing [macro commands](https://warcraft.wiki.gg/wiki/Macro_commands) via Macrotext or spell references.
 * **GCD** - Global Cooldown
 * **Client** - Your copy of WoW running on your computer
 * **Server** - The game server is running in Blizzard's data centre.
