@@ -64,6 +64,18 @@ When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) 
 
 ![image](https://github.com/user-attachments/assets/9d356402-9702-413e-86d5-90c91adf6ac1)
 
+### NDui Specific States
+NDui doesn't have a complete interface to manage Actionbar States from LibActionBar.
+
+To configure a Druid's state, `/tinspect button` then look at the `_state_action`. 
+![Image](https://github.com/user-attachments/assets/997b440a-b250-4f6b-b3c7-e744d6880ea7)
+
+Compare this to the state_actions - Click the N/A next to state_actions
+![Image](https://github.com/user-attachments/assets/c83ef7e3-f686-4139-81f9-b2247c2b2d68)
+
+Use the state where this button appears on the right eg if 101 use state 9 in GSE's Keybindings
+![Image](https://github.com/user-attachments/assets/86abb681-049b-48a8-a8d2-d5bc1a99c312)
+
 ## CVar ActionButtonUseKeyDown must be false
 It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp (ActionButtonUseKeyDown Disabled on the Troubleshooting tab).*
 
