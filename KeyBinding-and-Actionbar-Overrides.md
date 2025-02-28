@@ -48,19 +48,19 @@ You will need to Reload your UI when you turn this on or off.
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
 
 # Actionbar Overrides
-While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  Use the [/fstack command](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/KeyBinding-and-Actionbar-Overrides#fstack) to find the actionbar button. This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
+While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  Use the [/fstack command](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/KeyBinding-and-Actionbar-Overrides#fstack) to find the actionbar button. This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, NDui, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
 
 ![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
 
-The ElvUI/ConsolePort/Bartender4 version has some benefits over standard action bars.
+The ElvUI/ConsolePort/Bartender4/NDui version has some benefits over standard action bars.
 - GSE Logo to show it's ready.  Normal Actionbars can sometimes show an Empty slot.
 - All forms including override bar and vehicles supported. These two forms are hit-and-miss with normal Actionbars.
 
-The ElvUI/ConsolePort/Bartender4 version has the following known limitations
+The ElvUI/ConsolePort/Bartender4/NDui version has the following known limitations
 - When switching off a mount in combat the actionbar is unable to swap back to a GSE Sequence until you leave combat._  **The work around for this for Dungeons like Dawnbreaker is to switch to Steadyflight at the beginning of the dungeon.**_
 
 ## Main Actionbar Paging - Rogue and Druid
-When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort) and playing on a class that pages an action bar, like Druids and Rogues, to specify that a bind should happen on a specific page Look for Paging in ElvUI's options or State Configuration in BarTender 
+When using a LibActionButton based action bars (ElvUI, BarTender4, ConsolePort, NDui) and playing on a class that pages an action bar, like Druids and Rogues, to specify that a bind should happen on a specific page Look for Paging in ElvUI's options or State Configuration in BarTender 
 
 ![image](https://github.com/user-attachments/assets/9d356402-9702-413e-86d5-90c91adf6ac1)
 
