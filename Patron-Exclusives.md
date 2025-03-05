@@ -8,7 +8,7 @@ Opening sequences in a new window can be achieved for Patrons by hitting the Seq
 
 You can also also right click a sequence and choose to open in a new window.
 
-![Image](https://github.com/user-attachments/assets/66fa8ae5-bc39-49a5-a8d2-f231dd
+![Image](https://github.com/user-attachments/assets/66fa8ae5-bc39-49a5-a8d2-f231ddc5e941)
 
 When editing the same sequence in two different windows, when you hit save in one window the other window leaves a note that it is now out of date. ![Image](https://github.com/user-attachments/assets/71158df0-d76b-432f-8852-f8ef56365407)
 
