@@ -42,10 +42,5 @@ You need to know every spell in a castsequence. If you don’t, the castsequence
 
 GCD locks happen when you try to cast two or more abilities simultaneously. The rules are simple first in, first served. You need to think of each line in the sequence part of your macro like the hamburger patty. There are buns above and below it and other layers around it. When you press a key, that entire stack is sent to WoW. The first GCD ability that meats the modifiers and conditions is the only one processed, irrespective of whether it’s on cooldown or not or able to be cast or not. Even putting GCD spells from other classes can lock the stack.
 
-# TWW-SoD-Cata Classic /castsequence not following resets
-The War Within has introduced a new quirk to castsequences.  /castsequences in macrotext (within an action in GSE) are ignoring all the reset clauses.  This is a bug at Blizzards end and there is no ETA on when this will be fixed. In the interim the workaround is to create a normal /macro containing your castsequence and referencing it by name in the Macro block.  
-
-![image](https://github.com/user-attachments/assets/abb7bb71-265a-41de-ac0e-95e2a4b65846)
-
 # Having read all this why doesn’t castsequence do x when it’s supposed to?
 Castsequence is buggy at Blizzards end and will do whatever it wants.  It’s been broken this way since it was removed in the beta of BfA and shoehorned back in 1 day before launch.  The overall rule is this: if you need it to work don’t use a castsequence as 50% of the time it works every time.
