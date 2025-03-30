@@ -39,6 +39,7 @@ Note: The ActionButton2 may have a different name if you are using a mod like El
 ![image](https://github.com/user-attachments/assets/f8d81dc3-3636-4cd0-89b4-827de72b3d87)
 
 ## Troubleshooting
+### Tracking Macro Conditional Mods
 GSE has an option on the Troubleshooting tab that will spam what mods have been seen when you try to use a sequence.  It prints to your default chat window and is useful in figuring out if your mod keys are getting through.
 
 ![image](https://github.com/user-attachments/assets/55215753-4744-42c4-9594-264390276bc8)
@@ -46,6 +47,9 @@ GSE has an option on the Troubleshooting tab that will spam what mods have been 
 You will need to Reload your UI when you turn this on or off.
 
 There is also the ability to monitor this with a [WeakAura](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/Using-a-WeakAura-to-track-a-GSE-Sequence#monitor-mod-keys-and-keybinds).
+
+### Multiclick Buttons
+If you primarily use KeyBinds instead of Actionbar Overrides, on the Troubleshooting tab ensure "Use Multiclick Buttons" is set to True or checked.
 
 # Actionbar Overrides
 While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  Use the [/fstack command](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/KeyBinding-and-Actionbar-Overrides#fstack) to find the actionbar button. This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, NDui, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
@@ -107,6 +111,9 @@ https://github.com/user-attachments/assets/70826a88-b75f-4e92-9792-2aeda4efb332
 
 ### Some vehicles use the "Override Bar" not the Vehicle bar
 - Leave the following in your sequences to trigger the Override Bar.  `/click [overridebar] OverrideActionBarButton1` Change the number at the end for the corresponding OverrideActionBarButton.  Again use /fstack to find its name
+
+### MultiClick Buttons
+If you primarily use Actionbar Overrides instead of Keybinds, on the Troubleshooting tab ensure "Use Multiclick Buttons" is set to False or empty.
 
 # Useful Commands
 ## Manually clearing all KeyBinds
