@@ -1,6 +1,6 @@
 # Priority
 
-Priority essentially starts at the top of the sequence and then works through cycling down to the bottom of the macro until it gets to the last line.  In the case of a 7 line macro the first line is attempted 7 times more than the last line with line 2 6 times more and line 6 2 times more.  _This mathematical probability is the closed you can get in WoW to true Priority._  The execution will be as follows:
+Priority essentially starts at the top of the sequence and then works through cycling down to the bottom of the macro until it gets to the last line.  In the case of a 7 line macro the first line is attempted 7 times more than the last line with line 2 6 times more and line 6 2 times more.  _This mathematical probability is the closest you can get in WoW to true Priority._  The execution will be as follows:
 
 1
 12
