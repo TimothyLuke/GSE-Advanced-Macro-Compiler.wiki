@@ -4,14 +4,14 @@ GSE has two modes that can be used to activate a GSE Sequence.  Each mode requir
 Keybinding was added in GSE with in The War Within.  Basically Blizzard changed the rules with TWW.  The short version is the new rule is that you cannot have a macro (like on your actionbar) call another macro (like a GSE Sequence).  What you need to instead, is KeyBind the GSE Sequence directly.
 
 In the GSE main menu the KeyBinding button brings up the KeyBinding interface
-![image](https://github.com/user-attachments/assets/b1554e9f-db8f-4591-8f1c-d805e282635f)
+![image](https://github.com/user-attachments/assets/21bd6d16-6d9b-4600-b89e-e62f22b3b604)
 
 ## KeyBinding UI
-![image](https://github.com/user-attachments/assets/a08fd315-1c26-4667-bba2-407d0142f29e)
+![{E486AC9E-3338-45B1-BA29-C563B86E3EB2}](https://github.com/user-attachments/assets/d0dc4e10-a886-4a74-8d5a-1344e0da75df)
 When you open KeyBindings, you will see a list on the left of your current KeyBindings.  Selecting these will allow for editing them on the right.  To set a KeyBinding Click the Button "Set Key to Bind" then hit the key or combination like SHIFT-Key.  There are Special KeyBindings available those are on the next Button.  When you bind it is binding for the spec you are in.  To bind another spec you need to change specs.
 
 Your Sequences are in the drop down list.  By Default it will bind for All talent loadouts however you can select that this binding only works for specific loadouts.  When you change loadouts these bindings will change.
-![image](https://github.com/user-attachments/assets/f467e376-91a5-45b0-adc9-97bb1718d967)
+![image](https://github.com/user-attachments/assets/ad097452-2b30-46ec-91e9-1ce27751433e)
 
 **Note:** *Even if you plan on using Talent Loadout specific keybinds, still set a default specialisation level keybind. WoW’s Talent API works until it doesn’t and you can be in no man’s land without a fallback.* GSE’s order of operations when you change loadouts or specialisation is that it will apply specialisation level keybinds and then overwrite/rebind the Talent Loadout level keybinds over the top.
 
@@ -54,7 +54,7 @@ If you primarily use KeyBinds instead of Actionbar Overrides, on the Troubleshoo
 # Actionbar Overrides
 While KeyBinds work they don't have the immediate feedback that the old dragging the macro to the action bar had.  They also make using things like SkyRiding and Vehicles more complicated.  An Actionbar Override instead overrides your actionbar slot and puts the GSE Sequence directly there.  Use the [/fstack command](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/KeyBinding-and-Actionbar-Overrides#fstack) to find the actionbar button. This will only work if the slot is empty.  You bind them similar to a KeyBind but they work without changing your WoW Keybinds and you can simply put a spell back into the slot to use it instead. *Note: This works for the Standard Actionbars, ElvUI, NDui, Bartender4 and ConsolePort. This will not work for Dominos ... yet! Any mod that replaces or changes the default WoW Actionbars will need a custom implementation that I will look at on request.*
 
-![image](https://github.com/user-attachments/assets/683a4907-6d43-4c77-b1db-16aabcf0c970)
+![{02DEF1D5-E98D-4925-AD7B-58B744FA0DA6}](https://github.com/user-attachments/assets/fcc83f87-69c0-497d-b637-046c05fec06a)
 
 The ElvUI/ConsolePort/Bartender4/NDui version has some benefits over standard action bars.
 - GSE Logo to show it's ready.  Normal Actionbars can sometimes show an Empty slot.
