@@ -44,3 +44,50 @@ GSE has added an event to notify WeakAuras of the keyboard mods (Alt, Ctrl, Shif
 This WA shows in real time the Mods that a GSE Sequence has seen.
 
 ![image](https://github.com/user-attachments/assets/dc299d45-3242-4de6-a181-f4c01088aac6)
+
+# Using a WeakAura to update a Macro Icon
+There is no direct link between a GSE Sequence and a WoW macro.  You can however use a WeakAura to update the icon.  This WeakAura has two triggers.  One to update the MacroIcon to the sequence button and the other to update the MacroIcon back to the ? at the end of combat.
+
+Trigger 1:
+- Type: Custom
+- Event Type: Trigger State Updated (Advanced)
+- Check on: Event(s)
+- Event(s): GSE_SEQUENCE_ICON_UPDTE
+- Custom Trigger
+```Lua
+function(allstates, event,sourceName, spellinfo, ... )
+    if event == "GSE_SEQUENCE_ICON_UPDATE" then
+        
+        -- Update this list.  First key is the GSE Sequence, second key is the WoW Macro to update
+        local SequenceList = {
+            ["Pally_RET_Sod"] = "SoD_Ret"
+        }
+        if sourceName and spellinfo and SequenceList and SequenceList[sourceName] then
+            
+            local body = GetMacroBody(SequenceList[sourceName]) 
+            
+            if not string.find(body, spellinfo.name) then
+                SetMacroSpell(SequenceList[sourceName], spellinfo.name)
+            else
+                SetMacroSpell(SequenceList[sourceName], "INV_MISC_QUESTIONMARK")
+            end
+            return true
+        end
+    end
+end
+```
+
+Trigger 2:
+- Type: Custom
+- Event Type: Event
+- Event(s): PLAYER_REGEN_ENABLED
+- Custom Trigger
+```Lua
+-- Create a SetMacroIcon line for each sequence
+SetMacroIcon("SoD_RET", "INV_MISC_QUESTIONMARK")
+```
+
+The WA
+```
+!WA:2!DE1tVTnYv8iRMUTmPP2YjUBYUDxcH0a7TocjUibylsaQOmLTsKLCiPTt2flKhsosCAO4WmCySLx0dvyXICwx2l9Ko1fON0NGc)jyGq)cuFOFaC)a0(MHsYXo1xkbI1mV5nV)8BE)l52TqI7Jk9WVS0xwOBb)c(VBTbiMxDCuhEW3T0jUuMpMzG8ETpJghpVri5OJqmFDhknKtIhJs5buwZyoHgLOX61SD7emFZ)U7T)lxb(onHY4B2ZLr8DqUH4LyByBwZJgfmSDAyyfcZleVFFg9a7yKhopd5PK0JTs4igxZGer4AUTHFsc06ZzKoDWSK7Cp2KLF)qFSBA72o9IXSnnRVD1DQBWHnwOugAT(jX4WWA(jANKK6IFloIBdCtoCuRkLTDAz7u2YXifuIBCiQhMzfH6It0SuS6UjgfYdMD1Tzy4Qw2BBwV(G0OjMG2ipAyA3OmpWLH8jPjF317NMGRt6s4bwOqsNi3kMnCmTaFLJK(yUHGyTWDuax)osecm7IwRBesr(vnsihHxYQBkaZAgGB4TK4l0S8crjjYvUCuiysYLdsWHT3MsI4g1nR6m2DYZvfAiL9S85ZVD(hu6rNcNJzrOWDbaeu6pYqrKUiooyekYdEevsqCxRepqY5h6HL8RSP6wUzbcbdZ(10VdoEb73KIyy9QWdP(EbeoEqchhxoQti(ZNWOn4ex1qgeyerJWdzk)vk0J97bqnXRdJMgpkJ7ArqSt(1sj(Jw(5n26LF1Yp6XLx2kuIIx7eiQbckI4vHyekZ1Q8612XEGe42J4ZdU2Xzcjlc8NpiZ7aT9yX1Rkwu8KJXOeSnNPIT)OX(q8H84wYOfwcgeVFsFjpsZt8eJUisK6IIn)irnXZephwEJlsziN692me9NT6)UiXpEriex3cZ1LX567e7dy8O2miUcuoIJYdXdXbO8NMb7vLNivPRDfltZgSdNMdr)NllZHCbX0M0rZaGQdSSQTXMotWRSh4C5YL3krg8D1HsNGKLloIe1MYYGangGCYy1Cf8UZ7wzib4ZMMY8WF6vgH8)JPWdN)wKO5e)0CIFN4UJ9G0BF6br2hqIX7F80TY39aX1aevtCdnXVqt8l)S7jM)D38eiyVfYfEOD3I6dz0Y9Y0Q9h6bcN2vIfZjwquq8RfFMyr3mQXfo7EYCn1DhlPPY3KVm7lUJM4wAIpzCfAxxex3uEsYGzmeFRTRx(vMwTSm3WSrR1RzxgsdwxSK4xnr3naaEoH3HZ9FANgPQVSmkmeqeoozvDLGwnrHgsoxvxvZqIERQxQuj9v00Hps7mo1F6t1lcVWTSnFXoMnQy2QwLMnATZ2Rx2XSOopahP4x(nBX9V)K4a4CsIEijHxsxVkbEw0FnUNoqdUOUmWXg)MuCKN0muHKV)57r3tFlKhJQZP6PkbotfHuiTD2TRdAq)P6F7SJLFFDXTb)UhauqHpQFXVb4OOnD9wqWAXzC(NMTcC5ZGfDeylZqg1UZPSls4Rp7QFZ5rLZHmNz6Uu)EGbTbMRCrdy7YxMaxr)YLgy1ruUEcuDoQtjOZH)Ysr)EpRLK14x5dnk5N9e1Blz(s1)hiSZjhCyc()BbxSwJDBTvn7kTGWlBNAnBSvzRNx8cAiY)C7zyEklsNZsptXt5r(R8FW3OS8bvfVrQ4)SGilVaS3RfFswxUK4p(YIVfFS42tfsaXhBXjDX(Ipxdkc89YdHIJEIO4BEUusZgzzKGgKva6pTYBHhk8IFWuGrwHy5SWrtNIxoqiIfVb0y8cYrfEl2jRjSSYXF7kIh(JN(Am0ds2VKBj1sGydvdaOITSW90641)ak34IuGjlsqCPTc18U3VFjXIJHo2YMRYEwr(V7wXf44d5TscqqXXxMv2ox8Tvev)jRaCRKjlepzWSZk(BIIN)9U(z1YpjJ6SE6L3XPz8IkIW0wuzfDpvhpJYW2tZue5qCwBW)84S2kVAI5CS6CzfEs7EIDhQg)a7aenA0SHPyrg4usEgQy0B6md5hmXdI4XZxLros)fPiFz)lDhNZ54t10yfTdGot7XqX93BYImd4TKecm)3()pqNOzOZXzMERyPFhVqTgnGyiJMoon3s12B8mtsoxXTN4PV8C6xEQAyWM74uVwdZ)14oH0dQYYs46T9p5bLw7rzET8GJHMnBeob(dgijzRM)rDnNaI3RJWjj5hj3o1tvSnB6Q8dLBZgz(w9vxd0)y3uoNg1eMnagS0qsoqjKPM7XYnRpjviVsK1jGUwqjoJS5TCdWKob8FqS8UI7lN1tSQ6V)w1CFQMNHqsW(IvKeINhOuEs7COHo6WGlsIefiEQHS)V4QAIV6EJaS3dN1tD)(YzP7uN2jqusC3ZgmaD4CX3C6maYqN1jjYP59de)HrL3OhzNNvZPkBJHGUM8Fmiq8cHLXruA3CITZl2kB2ObtM(xFnrZ8QM)vMivi)fsxX7BDGmi(hSolou4ObvYLJyHdojMr7WG3JSHx(Ip9kZj(R7lELw)PwxGWoxH3(pE5)9
+```
