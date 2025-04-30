@@ -46,7 +46,7 @@ This WA shows in real time the Mods that a GSE Sequence has seen.
 ![image](https://github.com/user-attachments/assets/dc299d45-3242-4de6-a181-f4c01088aac6)
 
 # Using a WeakAura to update a Macro Icon
-There is no direct link between a GSE Sequence and a WoW macro.  You can however use a WeakAura to update the icon.  This WeakAura has two triggers.  One to update the MacroIcon to the sequence button and the other to update the MacroIcon back to the ? at the end of combat.
+There is no direct link between a GSE Sequence and a WoW macro.  You can however use a WeakAura to update the icon.  This WeakAura has two triggers.  One to update the MacroIcon to the sequence button and the other to update the MacroIcon back to the ? at the end of combat.  Create this aura to load always.
 
 Trigger 1:
 - Type: Custom
