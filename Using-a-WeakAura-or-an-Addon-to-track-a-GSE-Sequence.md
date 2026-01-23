@@ -1,4 +1,5 @@
-# Track Current Spell/Step of a Sequence
+# WeakAuras
+## Track Current Spell/Step of a Sequence
 With the 3.2 build of GSE, a WeakAura can track how a sequence executes.
 
 For those who want the things, here is a sample WA:
@@ -32,7 +33,7 @@ end
 
 This shows the name of the GSE Sequence, but if you changed `name = sourceName` to `name = spellinfo. name would have the Spell name appear at the bottom of the icon instead.
 
-# Monitor Mod Keys and KeyBinds
+## Monitor Mod Keys and KeyBinds
 GSE has added an event to notify WeakAuras of the keyboard mods (Alt, Ctrl, Shift) that have been seen with each click. The `GSE_MODS_VISIBLE` sends through the GSESequenceName and the modlist.  The modlist is a table showing which mods have been seen.
 
 ![image](https://github.com/user-attachments/assets/4a55b3a5-7652-4b48-bb33-1230cc814f5b)
@@ -45,7 +46,7 @@ This WA shows in real time the Mods that a GSE Sequence has seen.
 
 ![image](https://github.com/user-attachments/assets/dc299d45-3242-4de6-a181-f4c01088aac6)
 
-# Using a WeakAura to update a Macro Icon
+## Using a WeakAura to update a Macro Icon
 There is no direct link between a GSE Sequence and a WoW macro.  You can however use a WeakAura to update the icon.  This WeakAura has two triggers.  One to update the MacroIcon to the sequence button and the other to update the MacroIcon back to the ? at the end of combat.  Create this aura to load always.
 
 Trigger 1:
@@ -87,3 +88,8 @@ The WA
 ```
 !WA:2!vE1tVTnYv8yRMUTmBtDKtC3KD7UecPboBTfsCrcWwKaurzkBLilPqsBNSlwipKCK4utXHz4qBlx0dvyXICwx2l9Ko1fON0NGc)jyGq)cuFOFaC)c03muso2P(qfGTM5nV59NFZ7FAUDYN4(KIp(Rk(v57M3pV)7wBaI5vdh1Hh8DlDQlL5JzgiV99z044fmcjhFmI5R7qPHCs8yukpGYAeZj0OenwVgTBNG5B(pCV7F9AWNZsOm(M9CzeFhKBiEj2g2Mv9OrbdBNggwMW8cX71Nrp0og5HZXqEkj9uReoIX1mireUMBB4RKaT(CgPthml5EpGnz53p0h7M2UTtVymBtZAnRSDndoSXcLYqR1pjghgw1pr70Kux8b4iUnWn5OrTkxY2PLTtjlhRiux87Xrtgg4WYUPzTAwkkUBIrH8aJuWACJdr9WSbPrtmbTrE0W0UrzEGld5tst(UpUFAcUgPlHhyHcjDIClBw3X0c8vos6JZne0NfUJc463rIqGzxWADJqkYVIrc5y8swDtbywZaCdVLeFPMLxikjrUYLJcbltUCqcoSDtkjIBuZSIZy3jpxLPHu2lYLlxZCpQ4todohZIqH7aaiO0FKHIiDrCCWiuKh8iQKG4(wjEGKZn0dl5xzt1SCZcecgM9TPFhC8TSFBkIH1RapK67gq44bjCCCPOoH4VycJ2GtCDdzqGrencpKP8xPqpXVha7eVomAA8OmURgbXo5wlL4pA5xwFRx)1l)KNwAzRqjkEJtHOgiOiIxbIrOmxRsRxDB7bsGBxIpp4gNKjKSiWF(GmVd02tfFCfXIINDcgLGT5mvS9hn2hIpKh3sgTWsWG49t6l5rAEINz0frIuxuS5hjQkEH4LWYBEzkd5uVdYq0F2k)Nce)4fHqCDlmxxgNRVDSpGXJAZGymq5iokhepehGYDwgSxrEIuLU2LTmnRZoAAoe9FTSmhYfetBshndaQo0YQ6gB6mbVYEGNBU5YzLid(U(qPtqYYfhrIAtzzqGgdqozS6C59U37E4qcWNnnL5H)SRnc5)htHho)TirZl(PZj(DI7p2dsV9PhgzFijgV3jt3kF3de3aqunXn1e)cnXV8ZFGyH3D7tHG9wix4H2DlQpKrl3lZw2BOhiCAxjwmV4wI8I7kUNyr3mQX5p)EYum1DhlPPs7KVm7j(enXD0eF64Y0UUiUUP8KKbZyi(onRv6nMwTSm3WSER1RAxcsdwxSK4xnr31baEEH3r5Y1onsvFzzuyiGiCCYk6kbTsIcnKCUIUQMHe9wrVyXI6puth(qANXP(ZFUEb4fULT5R22SEzZwvl3OERTBUEjhZc68aCKIF5NzlwD1jXbW5Ke9qscVOUEfc8SOVpUNoqdUOUmWXg)2uCKN0muHKV)57s3vFlKhJQZP6PkbotfHuiTD2TRbAq)56)Pzhl)8nfAc(DpaOGcFu)cFlWrbB66TGG1cZ48ppBf4YNdl6iWwMHmQDxqzxMW3C(v)2lIkxazo30DP(9adAdmx5IgW2LVkb(q9RwARUky3ruUEcuFoQtrO3H)YsH)EpSfLv8F4hAw2tuUTKXRu7FGGUK(XHj4lr6)hHxOA9DATvv7YTGamBNQnQVvjRxw4d0sK)fOWW8uwKoNLEUYNYJ8B5FWNrz5eQQEJu5azbswEbyV9fFAwlWK4p5QIXf)AXNpvibeFSfN0f7l(cnOqW3lpekq6jIIV9fslnRNLvcAqwfO)0QV5FSWl(rtHgzvILZcjnDkC1qHiw8wqJX3soUWbyNSgXYQh)9RjE8pE2(yOpKSNj3sQLaXgQMaqvBzX7P1YR9buU5LPatxKG4sBfQ79GF)sIfhdDTLnyL9TI8F3DIZZXhXBLeGGcKVoR09CX3vru9VSIWTsMSq8SbZoRWVjkEH376Nxp)0mQZ6RxABNgXlQictCrLv19uD9mkbBpltrKJWzTc)lJZAT8MjMZjQZLv5jT7j2zOAeeSdq0OEJ6MIfzGtj5zOIrVPZnKBWepiIhVqfg5y9xLI8L9W0DCUGJpvtJv0oe6oTldf3F3jlYmGdijeygW9(FGorZqNtYm9wXs)o(wvRxhIHmA440ylvRVXZmj5Sf3DIN(6lOF5PQbcBSTtTQ1n)3J7espScllLRxZFYJkU2tY8A5bNanC2iCc8hmqsYwndK6AobeV9JWjj5gj3o1tvSnBcRCdLBZgB(o9vxd0)y3uoNg1aMpaMz0qsoqjKPM7jYnRpjviNsK1iGUULsCgzZC5gGjDc4)Gy5DeRkN3tSI6))w1SFQgOHqsWEIhkjeVaqP0Kw6qtD0rbxMejkq8Cd5maIRRj(6hmcWEpCwF196lNNUtnANarrX9pF4a0rZhF7PZbidDwNKiNO3pq8hgvAJEKTFrvNkSngc6AYpoiq8kHLXXuA35enZj2kB(Obt(fa6RjAKtnaq5jsfYFH0v8EwhkdI)bRZJdfoAqTC5yw4GtJz0om49iBaMV8ZU28I)2EI3O1FQ1fiSNl)b)Zx)Fd
 ```
+
+# Addon
+With the demise of WeakAuras, The messages described above `GSE_SEQUENCE_ICON_UPDATE` and `GSE_MODS_VISIBLE` can be subscribed to via an AceEvent:RegisterMessage callback - https://www.wowace.com/projects/ace3/pages/api/ace-event-3-0   GSE includes a prototype of these methods that can be looked at https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/blob/master/GSE_Utils/Tracker.lua This was part of [#1835](https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/issues/1835)
+
+An addon should depend on `GSE_Utils` in its TOC file.
