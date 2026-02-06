@@ -48,7 +48,7 @@ Touch of Death
 Rising Sun Kick 
 Fists of Fury 
 Whirling Dragon Punch 
-Attempt Tiger Palm. If this worked set this line to Blackout Kick for next time otherwise leave it as TP
+Attempt Tiger Palm. If this worked, set this line to Blackout Kick for next time otherwise leave it as TP
 (Reset)
 
 ## Pass 6 – (TP worked at 5):
@@ -56,7 +56,7 @@ Touch of Death
 Rising Sun Kick 
 Fists of Fury
 Whirling Dragon Punch
-Attempt Blackout Kick. If this worked set this line to TP for next time. 
+Attempt Blackout Kick. (If this worked set this line to TP for next time. )
 Chi Burst
 (Reset)
 
@@ -65,9 +65,9 @@ Touch of Death
 Rising Sun Kick 
 Fists of Fury 
 Whirling Dragon Punch 
-Attempt TP. If this worked set this line to BK for next time.
+Attempt TP. (If this worked set this line to BK for next time.)
 Chi Burst 
-Attempt Blackout Kick. If this worked set this line to TP for next time.
+Attempt Blackout Kick.( If this worked set this line to TP for next time.)
 (Reset)
 
 # Reverse Priority
