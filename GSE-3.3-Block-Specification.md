@@ -2,12 +2,13 @@ Where in previous versions of GSE each line was one discreet action it was noted
 
 **In short a Block is a series of commands to be executed on a particular click.**  Each block has a type that defines what kind of block it is.
 
-There are currently 5 types of blocks.
+There are currently 6 types of blocks.
 * Action - A normal series of macro commands for GSE to execute on this particular click
 * Repeat - A variation on an Action block that is to be repeated within this main block every _n_ times
 * Pause - An instruction to wait either a number of clicks or seconds before proceeding
 * Loop - A series of Blocks to loop through before proceeding with the rest of the macro
 * If - A choice between blocks
+* Embed - Insert the current compiled version of a sequence at this block
 
 # Action
 An Action is simply a Lua table consisting of strings that describe what to do.  These instructions form a "Stack" that wow processes top down.
@@ -521,3 +522,22 @@ The Block itself looks like the following.  The first set of actions is the True
 ```
 
 If blocks also have the limit that they are not able to be updated in combat.  When you zone or enter a dungeon or flag for PVP etc your macro template is recompiled and updated.  If blocks are only evaluated then.  As of 3.1.38 these are also evaluated when you change target so can do things dependant on the target selected.
+
+# Embed
+Embed Blocks allow you to insert a complete sequence into this location.
+
+As an example, the source Sequence "Test1"
+<img width="1427" height="830" alt="Image" src="https://github.com/user-attachments/assets/5b0aecac-dee5-4733-b710-5fe0dd8175d2" />
+
+Embed Test1 into into Test2
+<img width="1876" height="966" alt="Image" src="https://github.com/user-attachments/assets/a5c279c3-9288-4fff-ade6-5b2a23fc2822" />
+
+How this looks in the Lua object is:
+```
+{
+    ["Type"] = Statics.Actions.Embed,
+    ["Sequence"] = "SequenceName"
+}
+```
+
+GSE will first search for a sequence stored for the current class; if it cannot be found, it will then search Global Sequences.
