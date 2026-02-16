@@ -81,7 +81,7 @@ Use the state where this button appears on the right eg if 101 use state 9 in GS
 ![Image](https://github.com/user-attachments/assets/86abb681-049b-48a8-a8d2-d5bc1a99c312)
 
 ## CVar ActionButtonUseKeyDown must be false
-It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/ActionButtonKeyDown-or-ActionButtonKeyUp-and-Why-this-matters---Macro-Cycling-not-firing setting being set to KeyUp (ActionButtonUseKeyDown Disabled on the Troubleshooting tab).*
+It is worth noting that Actionbar Override functionality also depends on the https://github.com/TimothyLuke/GSE-Advanced-Macro-Compiler/wiki/CVAR-ActionButtonUseKeyDown.--Why-this-matters:--Macro-Cycling-not-firing setting being set to KeyUp (ActionButtonUseKeyDown Disabled on the Troubleshooting tab).*
 
 The last step that may needed if the Override doesn't immediately work after checking the value of ActionButtonUseKeyDown. You may need to change your bindings as a once off from SetBinding (Default) to SetBindingClick. If this is saved with /run SaveBindings(1) it will apply to all characters.  If saved per character instead it will need to be done for each character.
 
