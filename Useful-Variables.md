@@ -48,9 +48,11 @@ function(slot)
     if GSE.isEmpty(slot) then
         slot = 1
     end
+
+    -- Details! implementation
     local function GetDetailsDamage()
         local combat = Details:GetCurrentCombat()
-        local damageContainer = combat:GetContainer (DETAILS_ATTRIBUTE_DAMAGE)
+        local damageContainer = combat:GetContainer(DETAILS_ATTRIBUTE_DAMAGE)
         local actorsAmount = GSE.NewTable()
         for i, actor in damageContainer:ListActors() do
             local amount = actor.total
@@ -61,18 +63,57 @@ function(slot)
                 tinsert(actorsAmount, tempTable)
             end
         end
-        table.sort (actorsAmount, function(a,b) return a.total > b.total end)
+        table.sort(actorsAmount, function(a,b) return a.total > b.total end)
         return actorsAmount
     end
+
+    -- Blizzard Damage Meter fallback implementation
+    local function GetBlizzardDamage()
+        local actorsAmount = GSE.NewTable()
+        local inspectSegment = 1 -- 1 = current fight
+
+        if not RequestInspectRatings then -- basic API availability check
+            return actorsAmount
+        end
+
+        local numSegments, numPlayers = GetInspectRatingCount()
+        for i = 1, numPlayers do
+            local name, _, damage = GetInspectRating(inspectSegment, i)
+            if name and damage and damage >= 1 then
+                local tempTable = GSE.NewTable()
+                tempTable["name"] = name
+                tempTable["total"] = damage
+                tinsert(actorsAmount, tempTable)
+            end
+        end
+        table.sort(actorsAmount, function(a,b) return a.total > b.total end)
+        return actorsAmount
+    end
+
+    -- Dispatcher: prefer Details! if loaded, else fall back to Blizzard
+    local function GetDamage()
+        if Details and type(Details.GetCurrentCombat) == "function" then
+            local ok, result = pcall(GetDetailsDamage)
+            if ok and result and #result > 0 then
+                return result
+            end
+        end
+        return GetBlizzardDamage()
+    end
+
     if GetNumGroupMembers() < 1 then
         return "player"
     end
-    
-    local detailsUnitName = GetDetailsDamage()[slot].name
-    local unitName = detailsUnitName
-    local prefix = IsInRaid() and "raid" or "party" 
-    for k=1, GetNumGroupMembers() do
-        local unit = prefix..tostring(k)
+
+    local damageTable = GetDamage()
+    if not damageTable or #damageTable < slot then
+        return "player"
+    end
+
+    local unitName = damageTable[slot].name
+    local prefix = IsInRaid() and "raid" or "party"
+    for k = 1, GetNumGroupMembers() do
+        local unit = prefix .. tostring(k)
         local unitFullName = UnitName(unit)
         if not GSE.isEmpty(unitFullName) then
             if string.sub(unitName, 1, string.len(unitFullName)) == unitFullName then
@@ -82,7 +123,6 @@ function(slot)
     end
     return "player"
 end
-
 
 ```
 
