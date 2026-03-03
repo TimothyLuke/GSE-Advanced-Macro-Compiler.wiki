@@ -1,7 +1,7 @@
-GSE has two modes that can be used to activate a GSE Sequence.  Each mode requires you to make choices about how your UI is going to operate.  Your choices on these modes will also affect all characters.  For example if you Keybind 2 on one character and then set an Actionbar override for another with the key of 2 as its bind you will find that you have to keep setting things up.  Both modes have plusses and minuses so read through this fully before starting.
+GSE has two modes that can be used to activate a GSE Sequence.  Each mode requires you to make choices about how your UI is going to operate.    Actionbar Overrides embed the GSE sequence onto an Actionbar Button.  A keybind bypasses teh action button and access tke Sequence directly via the keystroke.  Your choices on these modes will also affect all characters. For example if you Keybind 2 on one character and then set an Actionbar override for another with the key of 2 as its bind you will find that you have to keep setting things up.  Both modes have plusses and minuses so read through this fully before starting.  
 
 # Actionbar Overrides
-Actionbar Overrides put the GSE Sequence onto an Actionbar Button.  The easy way to do this is to rightclick an actionbar button and select the GSE Sequence.  
+Actionbar Overrides put the GSE Sequence onto an Actionbar Button.  The easy way to do this is to rightclick an actionbar button and select the GSE Sequence.  This will also setup any settings that need to be set in GSE.
 
 <img width="564" height="331" alt="image" src="https://github.com/user-attachments/assets/c58407d9-4579-44ee-a898-f7f67d69ba9d" />
 
