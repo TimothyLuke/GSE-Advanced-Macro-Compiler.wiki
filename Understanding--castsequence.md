@@ -20,7 +20,7 @@ THe first common problem is Generators and Spenders of a resource on the same li
     /castsequence [nochanneling] Call Dreadstalkers, Demonic Empowerment
 
 # reset=time do not work with GSE
-/castsequence reset=15 spell1,spell2 is supposed to wait 15 seconds and then reset.  Except thats not what reset=15 means.  It means that if I dont press the button to attempt to use this spell in 15 seconds then reset.  The second you spam this button it resets the timer.  This only will work if its the only line in a GSE macro and nothing in PreMacro or PostMacro and you DONT HIT THE BUTTON.  
+/castsequence reset=15 spell1,spell2 is supposed to wait 15 seconds and then reset.  Except thats not what reset=15 means.  It means that if I dont press the button to attempt to use this spell in 15 seconds then reset.  The second you spam this button and any spell from any block works it resets the timer.  This will only work if it's the only line in a GSE macro and no other blocks, in which case, why wouldn't you just use a normal macro?
 
 # Once per Target
 A normal castsequence's behaviour is to repeat back to the beginning when you get to the end.  You can glitch a castsequence by putting a nonsensical name, essentially a fake ability that you do not know, at the end of a castsequence so it never repeats.  Doing this has the advantage that it doesn't lock the GCD so can be mixed with other spells.  Originally we would use `null` as the fake ability.  *This works till it doesn't and is random.  The name of what you put here is less important than putting something you don't know and will never know.*
